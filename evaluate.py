@@ -499,6 +499,12 @@ def main() -> None:
     )
     parser.add_argument("--p95-threshold-ms", type=float, default=60000.0)
     parser.add_argument("--resume", action="store_true", help="Resume from the selected results-path checkpoint.")
+    parser.add_argument(
+        "--case-id",
+        action="append",
+        default=[],
+        help="Run only the named case ID; may be supplied more than once.",
+    )
     args = parser.parse_args()
 
     base_settings = get_settings()
@@ -515,6 +521,12 @@ def main() -> None:
         if len(set(heldout_ids)) != len(heldout_ids) or existing_ids.intersection(heldout_ids):
             parser.error("Held-out case IDs must be unique and distinct from the reviewed case set.")
         cases.extend(heldout_cases)
+    if args.case_id:
+        selected_ids = set(args.case_id)
+        unknown_ids = selected_ids - {case["id"] for case in cases}
+        if unknown_ids:
+            parser.error(f"Unknown case ID(s): {', '.join(sorted(unknown_ids))}")
+        cases = [case for case in cases if case["id"] in selected_ids]
     if args.limit > 0:
         cases = cases[: args.limit]
 
@@ -672,6 +684,9 @@ def main() -> None:
             p95_threshold_ms=args.p95_threshold_ms,
             prior_rounds=prior_rounds,
         )
+        if "Repeated HTTP 429 responses" in str(error or rec.get("error") or ""):
+            print("[PARTIAL] Repeated HTTP 429 responses; stopping without further retries.", flush=True)
+            break
 
         if i < len(cases) - 1 and args.case_pause > 0:
             time.sleep(args.case_pause)

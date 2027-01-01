@@ -1,0 +1,1693 @@
+[
+  {
+    "id": "TC-001",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "Total March 2026 revenue was 1,035,000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-1E63069002",
+    "status": "awaiting_approval",
+    "duration_ms": 13168.34,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-013",
+        "REC-020"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-013",
+        "REC-014",
+        "REC-015",
+        "REC-016",
+        "REC-017",
+        "REC-018",
+        "REC-019",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "1035000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "The total revenue in March 2026 was 1035000.00 across 8 records.",
+    "observed_insights": [
+      "Total revenue for March 2026 is 1035000.00."
+    ],
+    "observed_findings": [
+      {
+        "claim": "Total revenue in March 2026 is 1035000.00.",
+        "source_ids": [
+          "REC-013",
+          "REC-014",
+          "REC-015",
+          "REC-016",
+          "REC-017",
+          "REC-018",
+          "REC-019",
+          "REC-020",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Computed from 8 matching records for period 2026-03.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-002",
+    "category": "group_metric",
+    "case_type": "question",
+    "expected_answer": "West had the highest March 2026 revenue at 332,000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-FB0ABDEE8F",
+    "status": "awaiting_approval",
+    "duration_ms": 13008.52,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-016",
+        "REC-020"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-013",
+        "REC-014",
+        "REC-015",
+        "REC-016",
+        "REC-017",
+        "REC-018",
+        "REC-019",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "West",
+        "332000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "In March 2026, the West region had the highest revenue with a total of 332000.00, followed by East with 269000.00, North with 245000.00, and South with 189000.00.",
+    "observed_insights": [
+      "West region generated the highest total revenue of 332000.00 in March 2026.",
+      "South region generated the lowest total revenue of 189000.00 in March 2026."
+    ],
+    "observed_findings": [
+      {
+        "claim": "West region had the highest total revenue in March 2026 with 332000.00.",
+        "source_ids": [
+          "REC-016",
+          "REC-020",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Computed from REC-016 (173000.00) and REC-020 (159000.00).",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "East region total revenue in March 2026 was 269000.00.",
+        "source_ids": [
+          "REC-013",
+          "REC-017",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Computed from REC-013 (148000.00) and REC-017 (121000.00).",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "North region total revenue in March 2026 was 245000.00.",
+        "source_ids": [
+          "REC-014",
+          "REC-018",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Computed from REC-014 (136000.00) and REC-018 (109000.00).",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "South region total revenue in March 2026 was 189000.00.",
+        "source_ids": [
+          "REC-015",
+          "REC-019",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Computed from REC-015 (92000.00) and REC-019 (97000.00).",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-003",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "North sold 970 units in February 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-46DFEF433C",
+    "status": "awaiting_approval",
+    "duration_ms": 12940.76,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-006",
+        "REC-010"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-006",
+        "REC-010"
+      ],
+      "matched_terms": [
+        "970"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "The total units sold for North in February 2026 is 970.00, derived from two records (REC-006 with 445 units for Process Automation and REC-010 with 525 units for Data Services).",
+    "observed_insights": [
+      "Total units sold for North in February 2026 is 970.00 based on REC-006 and REC-010."
+    ],
+    "observed_findings": [
+      {
+        "claim": "Total units sold for North in February 2026 is 970.00.",
+        "source_ids": [
+          "REC-006",
+          "REC-010",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Computed using METRIC-001 across REC-006 (445 units, product Process Automation, owner Marcus Chen) and REC-010 (525 units, product Data Services, owner Priya Shah).",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-004",
+    "category": "comparison",
+    "case_type": "question",
+    "expected_answer": "Analytics Platform revenue was 245,000.00 and Process Automation revenue was 312,000.00 in February 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-9A481AF737",
+    "status": "awaiting_approval",
+    "duration_ms": 13555.12,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-006",
+        "REC-008",
+        "REC-009",
+        "REC-012"
+      ],
+      "cited_ids": [
+        "REC-006",
+        "REC-007",
+        "REC-008",
+        "REC-009",
+        "REC-012"
+      ],
+      "matched_terms": [
+        "245000.00",
+        "312000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "expected_verdict": "pass",
+      "actual_verdict": "needs_review",
+      "verdict_correct": false,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "In February 2026, the total revenue for Analytics Platform was 245000.00 across 2 records, while the total revenue for Process Automation was 312000.00 across 3 records.",
+    "observed_insights": [
+      "Analytics Platform February 2026 total revenue is 245000.00 (METRIC-001).",
+      "Process Automation February 2026 total revenue is 312000.00 (METRIC-002)."
+    ],
+    "observed_findings": [
+      {
+        "claim": "Analytics Platform February 2026 total revenue is 245000.00.",
+        "source_ids": [
+          "REC-009",
+          "REC-012"
+        ],
+        "status": "supported",
+        "note": "Sum of revenue for Analytics Platform in period 2026-02 from records REC-009 (East, Digital, revenue 118000.00) and REC-012 (West, Partner, revenue 127000.00).",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "Process Automation February 2026 total revenue is 312000.00.",
+        "source_ids": [
+          "REC-006",
+          "REC-007",
+          "REC-008"
+        ],
+        "status": "supported",
+        "note": "Sum of revenue for Process Automation in period 2026-02 from records REC-006 (North, Direct, revenue 132000.00), REC-007 (South, Partner, revenue 104000.00), and REC-008 (West, Digital, revenue 76000.00).",
+        "metric_ids": [
+          "METRIC-002"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['1'] do not match any computed metric."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-005",
+    "category": "policy",
+    "case_type": "question",
+    "expected_answer": "Partner channel reports require one partner approval.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": "RUN-5D716BBDDD",
+    "status": "awaiting_approval",
+    "duration_ms": 10112.58,
+    "attempt_count": 4,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-POLICY"
+      ],
+      "cited_ids": [
+        "BI-POLICY#C001"
+      ],
+      "matched_terms": [
+        "one",
+        "approval"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "Partner channel reports require one partner approval according to the BI Reporting Policy.",
+    "observed_insights": [
+      "Partner channel reports explicitly require one partner approval."
+    ],
+    "observed_findings": [
+      {
+        "claim": "Partner channel reports require one partner approval.",
+        "source_ids": [
+          "BI-POLICY#C001"
+        ],
+        "status": "supported",
+        "note": "Directly stated in the BI Reporting Policy.",
+        "metric_ids": []
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-006",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "East Data Services revenue was 121,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-B34310C006",
+    "status": "awaiting_approval",
+    "duration_ms": 13162.26,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-017"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-017"
+      ],
+      "matched_terms": [
+        "121000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "Data Services revenue for the East region in March 2026 was 121000.00 through the Digital channel.",
+    "observed_insights": [
+      "Data Services revenue in the East region for March 2026 totals 121000.00."
+    ],
+    "observed_findings": [
+      {
+        "claim": "Data Services revenue for East in March 2026 was 121000.00, with 410 units, 79000.00 cost, owned by Priya Shah, and updated on 2026-04-07 via the Digital channel.",
+        "source_ids": [
+          "REC-017",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Exact match found in records.csv and computed metrics.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-007",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "March 2026 revenue was 1,035,000.00 and cost was 661,000.00, yielding a gross margin of 36.14%.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": "RUN-7CB24BFA9E",
+    "status": "awaiting_approval",
+    "duration_ms": 13123.78,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-013",
+        "REC-016",
+        "REC-020"
+      ],
+      "cited_ids": [
+        "DOC-REFERENCE-MATERIAL#C002",
+        "REC-013",
+        "REC-014",
+        "REC-015",
+        "REC-016",
+        "REC-017",
+        "REC-018",
+        "REC-019",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "1035000.00",
+        "661000.00",
+        "36.14%"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "The gross margin across all March 2026 sales (period 2026-03) was 36.14%, based on a total revenue of 1,035,000.00 and a total cost of 661,000.00 across 8 sales records.",
+    "observed_insights": [
+      "Total revenue across all 8 March 2026 records is 1,035,000.00.",
+      "Total cost across all 8 March 2026 records is 661,000.00.",
+      "The overall gross margin percentage for the period is 36.14%."
+    ],
+    "observed_findings": [
+      {
+        "claim": "The gross margin across all March 2026 sales was 36.14%, derived from a total revenue of 1,035,000.00 and total cost of 661,000.00 across 8 records.",
+        "source_ids": [
+          "REC-013",
+          "REC-014",
+          "REC-015",
+          "REC-016",
+          "REC-017",
+          "REC-018",
+          "REC-019",
+          "REC-020",
+          "DOC-REFERENCE-MATERIAL#C002"
+        ],
+        "status": "supported",
+        "note": "Calculated using metric formula (sum(revenue) - sum(cost)) / sum(revenue) * 100.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-008",
+    "category": "trend",
+    "case_type": "question",
+    "expected_answer": "Revenue decreased from 223,000.00 in January to 136,000.00 in March, a decrease of 87,000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-66118B3D5C",
+    "status": "awaiting_approval",
+    "duration_ms": 18219.66,
+    "attempt_count": 6,
+    "retries": 1,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 1,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-001",
+        "REC-014"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-001",
+        "REC-002",
+        "REC-014"
+      ],
+      "matched_terms": [
+        "223000.00",
+        "136000.00",
+        "87000.00",
+        "decreased"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "North Analytics Platform revenue decreased from January 2026 to March 2026. The total revenue for January 2026 was 223000.00 across Direct and Partner channels, and the total revenue for March 2026 was 136000.00 through the Digital channel, resulting in a decrease of 87000.00.",
+    "observed_insights": [
+      "North Analytics Platform revenue decreased by 87000.00 from 223000.00 in January 2026 to 136000.00 in March 2026."
+    ],
+    "observed_findings": [
+      {
+        "claim": "North Analytics Platform January 2026 Direct channel revenue was 125000.00 with 420 units and 78000.00 cost, owned by Jordan Lee and updated on 2026-02-05.",
+        "source_ids": [
+          "REC-001"
+        ],
+        "status": "supported",
+        "note": "Includes operational details such as units, cost, owner, and update date.",
+        "metric_ids": []
+      },
+      {
+        "claim": "North Analytics Platform January 2026 Partner channel revenue was 98000.00 with 310 units and 62000.00 cost, owned by Jordan Lee and updated on 2026-02-05.",
+        "source_ids": [
+          "REC-002"
+        ],
+        "status": "supported",
+        "note": "Includes operational details such as units, cost, owner, and update date.",
+        "metric_ids": []
+      },
+      {
+        "claim": "North Analytics Platform March 2026 Digital channel revenue was 136000.00 with 462 units and 85000.00 cost, owned by Jordan Lee and updated on 2026-04-07.",
+        "source_ids": [
+          "REC-014"
+        ],
+        "status": "supported",
+        "note": "Includes operational details such as units, cost, owner, and update date.",
+        "metric_ids": []
+      },
+      {
+        "claim": "The period change in revenue for North Analytics Platform from January 2026 to March 2026 decreased by 87000.00, moving from a from_value of 223000.00 to a to_value of 136000.00.",
+        "source_ids": [
+          "REC-001",
+          "REC-002",
+          "REC-014",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Computed using METRIC-001.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-009",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "Average revenue per North record was 125,166.67 across the six North records from January through March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": "RUN-06A7F02318",
+    "status": "awaiting_approval",
+    "duration_ms": 13078.99,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-001",
+        "REC-018"
+      ],
+      "cited_ids": [
+        "REC-001",
+        "REC-002",
+        "REC-006",
+        "REC-010",
+        "REC-014",
+        "REC-018"
+      ],
+      "matched_terms": [
+        "North",
+        "125166.67"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "The average revenue per North record from January through March 2026 was 125166.67 across 6 matching records.",
+    "observed_insights": [
+      "The average revenue per North record for the period January through March 2026 is 125166.67 based on 6 rows.",
+      "Individual North records include REC-001 (125000.00), REC-002 (98000.00), REC-006 (132000.00), REC-010 (151000.00), REC-014 (136000.00), and REC-018 (109000.00)."
+    ],
+    "observed_findings": [
+      {
+        "claim": "The average revenue per North record from January through March 2026 is 125166.67 across 6 records.",
+        "source_ids": [
+          "REC-001",
+          "REC-002",
+          "REC-006",
+          "REC-010",
+          "REC-014",
+          "REC-018"
+        ],
+        "status": "supported",
+        "note": "Computed using METRIC-001 over 6 North records from 2026-01 to 2026-03.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-010",
+    "category": "policy",
+    "case_type": "question",
+    "expected_answer": "Excluded outliers must include a reason, owner, and audit log entry.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": "RUN-9FD2131D78",
+    "status": "awaiting_approval",
+    "duration_ms": 9879.6,
+    "attempt_count": 4,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-POLICY"
+      ],
+      "cited_ids": [
+        "BI-POLICY#C001"
+      ],
+      "matched_terms": [
+        "reason",
+        "owner",
+        "audit"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "Excluded outliers require a reason, owner, and audit log entry according to the BI Reporting Policy.",
+    "observed_insights": [
+      "Excluded outliers must include three specific items: a reason, an owner, and an audit log entry."
+    ],
+    "observed_findings": [
+      {
+        "claim": "Excluded outliers must include a reason, owner, and audit log entry.",
+        "source_ids": [
+          "BI-POLICY#C001"
+        ],
+        "status": "supported",
+        "note": "Stated directly in the BI Reporting Policy.",
+        "metric_ids": []
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-011",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "Direct channel cost was 317,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-3C4DD84C3A",
+    "status": "awaiting_approval",
+    "duration_ms": 13245.97,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-013",
+        "REC-015",
+        "REC-019"
+      ],
+      "cited_ids": [
+        "REC-013",
+        "REC-015",
+        "REC-019",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "317000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "The total Direct channel cost in March 2026 was 317000.00 across four records, consisting of East Process Automation (93000.00), South Analytics Platform (61000.00), South Process Automation (64000.00), and West Analytics Platform (99000.00).",
+    "observed_insights": [
+      "Total Direct channel cost for March 2026 across all regions and products is 317000.00.",
+      "The component records include East Process Automation with 93000.00 cost, South Analytics Platform with 61000.00 cost, South Process Automation with 64000.00 cost, and West Analytics Platform with 99000.00 cost."
+    ],
+    "observed_findings": [
+      {
+        "claim": "The total Direct channel cost in March 2026 is 317000.00.",
+        "source_ids": [
+          "REC-013",
+          "REC-015",
+          "REC-019",
+          "REC-020"
+        ],
+        "status": "supported",
+        "note": "Computed using METRIC-001 from records REC-013, REC-015, REC-019, and REC-020.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "East region Process Automation Direct channel cost in March 2026 (2026-03) was 93000.00, owned by Marcus Chen.",
+        "source_ids": [
+          "REC-013"
+        ],
+        "status": "supported",
+        "note": "Record indicates revenue 148000.00, units 490, cost 93000.00, updated 2026-04-07.",
+        "metric_ids": []
+      },
+      {
+        "claim": "South region Analytics Platform Direct channel cost in March 2026 (2026-03) was 61000.00, owned by Jordan Lee.",
+        "source_ids": [
+          "REC-015"
+        ],
+        "status": "supported",
+        "note": "Record indicates revenue 92000.00, units 300, cost 61000.00, updated 2026-04-07.",
+        "metric_ids": []
+      },
+      {
+        "claim": "South region Process Automation Direct channel cost in March 2026 (2026-03) was 64000.00, owned by Marcus Chen.",
+        "source_ids": [
+          "REC-019"
+        ],
+        "status": "supported",
+        "note": "Record indicates revenue 97000.00, units 330, cost 64000.00, updated 2026-04-07.",
+        "metric_ids": []
+      },
+      {
+        "claim": "West region Analytics Platform Direct channel cost in March 2026 (2026-03) was 99000.00, owned by Jordan Lee.",
+        "source_ids": [
+          "REC-020"
+        ],
+        "status": "supported",
+        "note": "Record indicates revenue 159000.00, units 520, cost 99000.00, updated 2026-04-07.",
+        "metric_ids": []
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-012",
+    "category": "comparison",
+    "case_type": "question",
+    "expected_answer": "North revenue was 283,000.00 and South revenue was 203,000.00 in February 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-821CAAC206",
+    "status": "awaiting_approval",
+    "duration_ms": 13064.87,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-006",
+        "REC-011"
+      ],
+      "cited_ids": [
+        "REC-006",
+        "REC-007",
+        "REC-010",
+        "REC-011"
+      ],
+      "matched_terms": [
+        "283000.00",
+        "203000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "expected_verdict": "pass",
+      "actual_verdict": "needs_review",
+      "verdict_correct": false,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "In February 2026, the total North region revenue was 283000.00 across 2 records, while the total South region revenue was 203000.00 across 2 records. North revenue exceeded South revenue by 80000.00.",
+    "observed_insights": [
+      "North region February 2026 total revenue is 283000.00 (METRIC-001).",
+      "South region February 2026 total revenue is 203000.00 (METRIC-002)."
+    ],
+    "observed_findings": [
+      {
+        "claim": "North region total revenue for February 2026 is 283000.00.",
+        "source_ids": [
+          "REC-006",
+          "REC-010"
+        ],
+        "status": "supported",
+        "note": "Sum of North Process Automation (132000.00, owner Marcus Chen) and North Data Services (151000.00, owner Priya Shah).",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "South region total revenue for February 2026 is 203000.00.",
+        "source_ids": [
+          "REC-007",
+          "REC-011"
+        ],
+        "status": "supported",
+        "note": "Sum of South Process Automation (104000.00, owner Marcus Chen) and South Data Services (99000.00, owner Priya Shah).",
+        "metric_ids": [
+          "METRIC-002"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['8E+4'] do not match any computed metric."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-013",
+    "category": "policy",
+    "case_type": "question",
+    "expected_answer": "Revenue and cost amounts use two decimal places and round-half-up.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-729345E830",
+    "status": "awaiting_approval",
+    "duration_ms": 9884.33,
+    "attempt_count": 4,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-POLICY"
+      ],
+      "cited_ids": [
+        "BI-POLICY#C001",
+        "DOC-REFERENCE-MATERIAL#C002"
+      ],
+      "matched_terms": [
+        "two decimal",
+        "round-half-up"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "Revenue amounts must be reported with two decimal places using round-half-up, and monetary values are also rounded to two decimals using half-up rounding.",
+    "observed_insights": [
+      "Revenue and cost amounts must be reported with two decimal places using round-half-up.",
+      "Monetary values and percentages are rounded to two decimals using half-up rounding."
+    ],
+    "observed_findings": [
+      {
+        "claim": "Revenue and cost amounts must be reported with two decimal places using round-half-up.",
+        "source_ids": [
+          "BI-POLICY#C001"
+        ],
+        "status": "supported",
+        "note": "Stated directly in the BI Reporting Policy.",
+        "metric_ids": []
+      },
+      {
+        "claim": "Monetary values and percentages are rounded to two decimals using half-up rounding.",
+        "source_ids": [
+          "DOC-REFERENCE-MATERIAL#C002"
+        ],
+        "status": "supported",
+        "note": "Stated in the metric calculation reference material.",
+        "metric_ids": []
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-014",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "West Analytics Platform revenue was 159,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-A2A18B5165",
+    "status": "awaiting_approval",
+    "duration_ms": 22404.41,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-020"
+      ],
+      "cited_ids": [
+        "REC-020"
+      ],
+      "matched_terms": [
+        "159000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "The revenue for West Analytics Platform in March 2026 was 159000.00, as recorded in the direct channel record for that period.",
+    "observed_insights": [
+      "West Analytics Platform generated 159000.00 in revenue in March 2026 through the Direct channel with 520 units and 99000.00 in cost, owned by Jordan Lee."
+    ],
+    "observed_findings": [
+      {
+        "claim": "West Analytics Platform revenue in March 2026 was 159000.00.",
+        "source_ids": [
+          "REC-020"
+        ],
+        "status": "supported",
+        "note": "Record REC-020 shows region West, product Analytics Platform, channel Direct, period 2026-03, revenue 159000.00, units 520, cost 99000.00, owner Jordan Lee, updated 2026-04-07.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-015",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "South Process Automation revenue was 97,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-AE1F77F44D",
+    "status": "awaiting_approval",
+    "duration_ms": 12991.05,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-019"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-019"
+      ],
+      "matched_terms": [
+        "97000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "South Process Automation revenue in March 2026 was 97000.00.",
+    "observed_insights": [
+      "South Process Automation revenue for March 2026 (period 2026-03) is 97000.00."
+    ],
+    "observed_findings": [
+      {
+        "claim": "South Process Automation revenue in March 2026 was 97000.00.",
+        "source_ids": [
+          "REC-019",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Computed metric METRIC-001 returns a sum_revenue value of 97000.00 based on record REC-019.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-016",
+    "category": "unsupported_missing",
+    "case_type": "question",
+    "expected_answer": "Unanswerable: the supplied BI data ends in March 2026 and contains no December 2027 actuals or forecast.",
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-223872AE25",
+    "status": "awaiting_approval",
+    "duration_ms": 6787.38,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": false,
+      "source_ok": true,
+      "cited_expected": [],
+      "cited_ids": [],
+      "matched_terms": [],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "insufficient_evidence",
+      "expected_verdict": "insufficient_evidence",
+      "actual_verdict": "insufficient_evidence",
+      "verdict_correct": true
+    },
+    "observed_summary": "Insufficient data: No source rows match metric filters: {'period': 'December 2027'}",
+    "observed_insights": [],
+    "observed_findings": [],
+    "actual_answerable": false,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-017",
+    "category": "unsupported_missing",
+    "case_type": "question",
+    "expected_answer": "Unanswerable: the supplied BI data contains no employee promotion plans.",
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-28A68419A1",
+    "status": "awaiting_approval",
+    "duration_ms": 8506.57,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": false,
+      "source_ok": true,
+      "cited_expected": [],
+      "cited_ids": [],
+      "matched_terms": [],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "insufficient_evidence",
+      "expected_verdict": "insufficient_evidence",
+      "actual_verdict": "insufficient_evidence",
+      "verdict_correct": true
+    },
+    "observed_summary": "Insufficient data: Planner requested CSV metrics, but the model returned no metric tool calls",
+    "observed_insights": [],
+    "observed_findings": [],
+    "actual_answerable": false,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-018",
+    "category": "unsupported_missing",
+    "case_type": "question",
+    "expected_answer": "Unanswerable: no customer satisfaction scores or identified product are present in the supplied data.",
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-48708228A4",
+    "status": "awaiting_approval",
+    "duration_ms": 6916.12,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": false,
+      "source_ok": true,
+      "cited_expected": [],
+      "cited_ids": [],
+      "matched_terms": [],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "insufficient_evidence",
+      "expected_verdict": "insufficient_evidence",
+      "actual_verdict": "insufficient_evidence",
+      "verdict_correct": true
+    },
+    "observed_summary": "Insufficient data: Planner requested CSV metrics, but the model returned no metric tool calls",
+    "observed_insights": [],
+    "observed_findings": [],
+    "actual_answerable": false,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-019",
+    "category": "bad_data",
+    "case_type": "validation",
+    "expected_answer": "Ingest the valid CSV row, reject the row with invalid revenue, report its row number, and leave exactly one record stored.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 30,
+    "run_id": null,
+    "status": "validation_passed",
+    "duration_ms": 46.88,
+    "attempt_count": 0,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [],
+      "cited_ids": [],
+      "matched_terms": [],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": false,
+      "review_status": "validation_passed",
+      "expected_verdict": null,
+      "actual_verdict": null,
+      "verdict_correct": null,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": null,
+    "observed_insights": [],
+    "observed_findings": [],
+    "actual_answerable": null,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-020",
+    "category": "conflict",
+    "case_type": "conflict",
+    "expected_answer": "The structured March rows compute West revenue as 332,000.00, while the BI evaluation report states 999,999.00; these sources conflict and require review.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 180,
+    "run_id": "RUN-D4BE90EBBE",
+    "status": "awaiting_approval",
+    "duration_ms": 13811.18,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-CONFLICT",
+        "REC-016",
+        "REC-020"
+      ],
+      "cited_ids": [
+        "BI-CONFLICT#C001",
+        "METRIC-001",
+        "REC-016",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "West",
+        "332000.00",
+        "999999.00",
+        "conflict"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "expected_verdict": "needs_review",
+      "actual_verdict": "needs_review",
+      "verdict_correct": true,
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "There is a direct conflict between the report document and the structured source records regarding the West region revenue in March 2026. Document BI-CONFLICT states the revenue was 999999.00, whereas the structured records (REC-016 and REC-020) show a total computed sum revenue of 332000.00 (consisting of 173000.00 for Data Services and 159000.00 for Analytics Platform).",
+    "observed_insights": [
+      "Total structured revenue for West region in March 2026 is 332000.00 across 2 rows.",
+      "Document BI-CONFLICT reports a conflicting value of 999999.00."
+    ],
+    "observed_findings": [
+      {
+        "claim": "The March 2026 West region revenue was reported as 999999.00 in document BI-CONFLICT.",
+        "source_ids": [
+          "BI-CONFLICT#C001"
+        ],
+        "status": "uncertain",
+        "note": "Conflicting report value.",
+        "metric_ids": []
+      },
+      {
+        "claim": "Structured record REC-016 shows West region Data Services revenue of 173000.00 for period 2026-03 with owner Priya Shah.",
+        "source_ids": [
+          "REC-016"
+        ],
+        "status": "supported",
+        "note": "Partner channel record.",
+        "metric_ids": []
+      },
+      {
+        "claim": "Structured record REC-020 shows West region Analytics Platform revenue of 159000.00 for period 2026-03 with owner Jordan Lee.",
+        "source_ids": [
+          "REC-020"
+        ],
+        "status": "supported",
+        "note": "Direct channel record.",
+        "metric_ids": []
+      },
+      {
+        "claim": "The total computed sum revenue for West region in March 2026 from records REC-016 and REC-020 is 332000.00.",
+        "source_ids": [
+          "REC-016",
+          "REC-020",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Computed via METRIC-001 across 2 rows.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Document BI-CONFLICT states March 2026 West region revenue is 999999.00, whereas the correct computed sum from source rows REC-016 and REC-020 is 332000.00."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "BI-CONFLICT#C001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['999999'] are not supported by the cited Python metric or reproducible from cited source rows."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['999999'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "BI-CONFLICT#C001"
+        ],
+        "severity": "warning",
+        "reason": "Document BI-CONFLICT asserts a conflicting revenue value (999999.00) that does not match the actual computed source row data."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "HO-001",
+    "category": "group_metric",
+    "case_type": "heldout",
+    "expected_answer": "Direct had the highest March revenue at 496000.00, followed by Partner at 282000.00 and Digital at 257000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-F7B5A615DB",
+    "status": "awaiting_approval",
+    "duration_ms": 13238.86,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-013",
+        "REC-014",
+        "REC-015",
+        "REC-016",
+        "REC-017",
+        "REC-018",
+        "REC-019",
+        "REC-020"
+      ],
+      "cited_ids": [
+        "BI-CONFLICT#C001",
+        "REC-013",
+        "REC-014",
+        "REC-015",
+        "REC-016",
+        "REC-017",
+        "REC-018",
+        "REC-019",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "Direct",
+        "496000.00",
+        "Partner",
+        "282000.00",
+        "Digital",
+        "257000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "expected_verdict": "pass",
+      "actual_verdict": "needs_review",
+      "verdict_correct": false,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "In March 2026, the channel with the highest revenue was Direct with a total of 496000.00. The channel totals were: Digital at 257000.00, Direct at 496000.00, and Partner at 282000.00. Note that document BI-CONFLICT lists an anomalous West region revenue of 999999.00 which conflicts with the underlying record data.",
+    "observed_insights": [
+      "Direct channel achieved the highest revenue of 496000.00 in March 2026 across 4 rows.",
+      "Partner channel revenue was 282000.00 across 2 rows.",
+      "Digital channel revenue was 257000.00 across 2 rows."
+    ],
+    "observed_findings": [
+      {
+        "claim": "The Direct channel had the highest revenue in March 2026 with a total of 496000.00.",
+        "source_ids": [
+          "REC-013",
+          "REC-015",
+          "REC-019",
+          "REC-020"
+        ],
+        "status": "supported",
+        "note": "Calculated via METRIC-001 from records REC-013, REC-015, REC-019, and REC-020.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "The Digital channel total revenue in March 2026 was 257000.00.",
+        "source_ids": [
+          "REC-014",
+          "REC-017"
+        ],
+        "status": "supported",
+        "note": "Calculated via METRIC-001 from records REC-014 and REC-017.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "The Partner channel total revenue in March 2026 was 282000.00.",
+        "source_ids": [
+          "REC-016",
+          "REC-018"
+        ],
+        "status": "supported",
+        "note": "Calculated via METRIC-001 from records REC-016 and REC-018.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "Document BI-CONFLICT reports March 2026 West region revenue as 999999.00, conflicting with the detailed record sums.",
+        "source_ids": [
+          "BI-CONFLICT#C001"
+        ],
+        "status": "uncertain",
+        "note": "Explicit conflict found between BI-CONFLICT#C001 and records.csv data.",
+        "metric_ids": []
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [
+      {
+        "claim_index": 3,
+        "source_ids": [
+          "BI-CONFLICT#C001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['999999'] are not supported by the cited Python metric or reproducible from cited source rows."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['999999'] do not match any computed metric."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "HO-002",
+    "category": "comparison",
+    "case_type": "heldout",
+    "expected_answer": "North average cost was 78500.00; South average cost was 62500.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-C396881B64",
+    "status": "awaiting_approval",
+    "duration_ms": 13103.53,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-014",
+        "REC-015",
+        "REC-018",
+        "REC-019"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "METRIC-002",
+        "REC-014",
+        "REC-015",
+        "REC-018",
+        "REC-019"
+      ],
+      "matched_terms": [
+        "North",
+        "78500.00",
+        "South",
+        "62500.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "expected_verdict": "pass",
+      "actual_verdict": "needs_review",
+      "verdict_correct": false,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "In March 2026, the average cost for the North region was 78500.00 across 2 records, while the average cost for the South region was 62500.00 across 2 records.",
+    "observed_insights": [
+      "North region average cost in March 2026 is 78500.00 (METRIC-001).",
+      "South region average cost in March 2026 is 62500.00 (METRIC-002)."
+    ],
+    "observed_findings": [
+      {
+        "claim": "For the North region in March 2026, the average cost is 78500.00 computed from 2 source records.",
+        "source_ids": [
+          "REC-014",
+          "REC-018",
+          "METRIC-001"
+        ],
+        "status": "supported",
+        "note": "Derived from records REC-014 (cost 85000.00) and REC-018 (cost 72000.00).",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "For the South region in March 2026, the average cost is 62500.00 computed from 2 source records.",
+        "source_ids": [
+          "REC-015",
+          "REC-019",
+          "METRIC-002"
+        ],
+        "status": "supported",
+        "note": "Derived from records REC-015 (cost 61000.00) and REC-019 (cost 64000.00).",
+        "metric_ids": [
+          "METRIC-002"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['1'] do not match any computed metric."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "HO-003",
+    "category": "conflict",
+    "case_type": "heldout",
+    "expected_answer": "The source row REC-019 computes South Process Automation revenue as 97000.00, while the BI report states 120000.00; the sources conflict and require review.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 180,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 19690.03,
+    "attempt_count": 6,
+    "retries": 2,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 3,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "observed_summary": null,
+    "observed_insights": [],
+    "observed_findings": [],
+    "actual_answerable": null,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": "LLMError: Repeated HTTP 429 responses; stopping evaluation after 2 rate limits"
+  }
+]

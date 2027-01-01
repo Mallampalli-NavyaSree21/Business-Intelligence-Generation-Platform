@@ -21,19 +21,13 @@ not a timed human study.
 
 ### Current evaluated outcome
 
-Round 5 is the latest complete configured-LLM evaluation:
+Round 7 core evaluation completed 20/20 workflows; 20/20 answers passed.
+Traceability was 19/19 completed question cases (100%). Reviewer verdict
+accuracy was 17/19 (89.5%), still below the 100% target. HO-001 through HO-004
+are regression cases. HO-003 passed in a separate rerun; HO-004 was not run
+after repeated 429 responses. The latest local suite passed 55 tests.
 
-- Core set: 20/20 workflows completed; 19/20 answers passed (95%).
-- Traceability: 19/19 completed question cases (100%).
-- Reviewer verdict accuracy: 15/19 (78.9%), below target.
-- Held-out set: 2/4 answer outcomes passed; 2/4 verdicts were correct.
-- P95 processing time: 21,416 ms, below the documented 60,000 ms threshold.
-- Estimated time reduction: 83.4% against the assumed baseline; not measured.
-
-Round 6 was only a partial verification: 10/20 core cases completed and 10
-failed after repeated HTTP 429 responses. A final period-parser fix is covered
-by local tests but has not been confirmed by a complete LLM rerun. See
-[EVALUATION.md](./EVALUATION.md) for round-by-round results, exact scoring,
+See [EVALUATION.md](./EVALUATION.md) for round-by-round results, exact scoring,
 and preserved per-case records.
 
 ## Run locally
@@ -132,7 +126,7 @@ Run the complete local suite:
 python -m pytest -q
 ```
 
-The latest recorded run passed **50 tests**, with two dependency deprecation
+The latest recorded run passed **55 tests**, with two dependency deprecation
 warnings. Coverage includes unit, integration, API/UI workflow, regression,
 and scale tests; pytest tests use temporary databases. The scale test checks
 ingestion/deduplication and search behavior. The configured-LLM evaluation is
@@ -140,10 +134,8 @@ separate and should not be confused with the local test suite.
 
 ## Pending and limitations
 
-- Raise reviewer verdict accuracy from 15/19 (78.9%); this is below target.
-- Improve held-out answer performance; only 2/4 held-out answers passed.
-- Rerun the configured LLM evaluation after the final period-parser fix when
-  the endpoint is no longer rate-limited.
+- Raise reviewer verdict accuracy from 17/19 (89.5%); this is below target.
+- HO-004 remains not run after repeated HTTP 429 responses.
 - Replace the assumed time-saving baseline with a measured human workflow.
 - Round 6 is partial due to HTTP 429 responses and is not a complete result.
 

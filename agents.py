@@ -270,6 +270,7 @@ class LLMClient:
         self.retry_count = 0
         self.rate_limit_hits = 0
         self.validation_retry_count = 0
+        self._consecutive_rate_limit_hits = 0
 
     def _pace(self) -> None:
         if self.min_interval_seconds <= 0.0 or self._last_call_ts == 0.0:
@@ -341,6 +342,12 @@ class LLMClient:
                     last_error = f"HTTP {resp.status_code}"
                     if resp.status_code == 429:
                         self.rate_limit_hits += 1
+                        self._consecutive_rate_limit_hits += 1
+                        if self._consecutive_rate_limit_hits >= 2:
+                            raise LLMError(
+                                f"Repeated HTTP 429 responses; stopping evaluation after "
+                                f"{self._consecutive_rate_limit_hits} rate limits"
+                            )
                         retry_after = _parse_retry_after(resp.headers.get("Retry-After"))
                         wait = retry_after if retry_after is not None else max(5.0, backoff * (2 ** (attempt - 1)))
                         logger.warning("LLM rate limited (429) attempt=%d/%d; pausing %.1fs", attempt, max_retries, wait)
@@ -370,6 +377,7 @@ class LLMClient:
                     raise LLMError(f"LLM request failed with HTTP {resp.status_code}: {detail}")
 
                 try:
+                    self._consecutive_rate_limit_hits = 0
                     return resp.json()
                 except json.JSONDecodeError as exc:
                     raise LLMError(f"LLM returned non-JSON HTTP body: {exc}") from exc
@@ -1302,11 +1310,51 @@ class WorkflowPipeline:
                     periods = self._period_filter_values(value)
                     if periods is not None:
                         return str(row[field]) in periods
-                return str(row[field]).casefold() == value.strip().casefold()
+                row_value = str(row[field]).strip().casefold()
+                filter_value = value.strip().casefold()
+                if row_value == filter_value:
+                    return True
+                if field in {"region", "product", "channel"}:
+                    return bool(row_value) and re.search(
+                        rf"(?:^|[^a-z0-9]){re.escape(row_value)}(?:$|[^a-z0-9])",
+                        filter_value,
+                    )
+                return False
+
+            effective_filters = dict(request.filters)
+            known_records = self.store.list_records()
+            dimension_values = {
+                dimension: sorted({
+                    str(row[dimension]).strip()
+                    for row in known_records
+                    if str(row.get(dimension, "")).strip()
+                })
+                for dimension in ("region", "product", "channel")
+            }
+            for field, value in list(request.filters.items()):
+                if field not in dimension_values:
+                    continue
+                normalized = value.strip().casefold()
+                if any(str(row.get(field, "")).strip().casefold() == normalized for row in known_records):
+                    continue
+                parsed_field_value: str | None = None
+                for dimension, known_values in dimension_values.items():
+                    for known_value in known_values:
+                        if re.search(
+                            rf"(?:^|[^a-z0-9]){re.escape(known_value.casefold())}(?:$|[^a-z0-9])",
+                            normalized,
+                        ):
+                            effective_filters.setdefault(dimension, known_value)
+                            if dimension == field:
+                                parsed_field_value = known_value
+                if parsed_field_value:
+                    effective_filters[field] = parsed_field_value
+                else:
+                    effective_filters.pop(field, None)
 
             rows = [
                 row for row in self.store.list_records()
-                if all(matches_filter(row, field, value) for field, value in request.filters.items())
+                if all(matches_filter(row, field, value) for field, value in effective_filters.items())
             ]
             if not rows:
                 raise NoMatchingRowsError(f"No source rows match metric filters: {request.filters}")
@@ -1335,7 +1383,7 @@ class WorkflowPipeline:
         return {
             "metric_id": metric_id,
             "tool_name": "calculate_bi_metric",
-            "arguments": request.model_dump(),
+            "arguments": request.model_copy(update={"filters": effective_filters}).model_dump(),
             "result": result,
             "source_ids": [row["record_id"] for row in source_rows],
             "source_rows": source_rows,
@@ -1354,6 +1402,8 @@ class WorkflowPipeline:
             "You select deterministic BI metric tools. Choose only tools and filters relevant to the request. "
             "Never calculate, estimate, or provide metric values; Python performs every calculation. "
             "Use a group metric when the user asks for a comparison or breakdown. "
+            "For average requests, use average_revenue, average_units, or average_cost based on the requested measure; "
+            "for comparisons across regions, products, or channels, issue one exact filtered average call per requested dimension value. "
             "Return tool calls only."
         )
         user_prompt = (
@@ -1380,6 +1430,71 @@ class WorkflowPipeline:
             raise NoMetricToolsRequestedError(
                 "Planner requested CSV metrics, but the model returned no metric tool calls"
             )
+        records = self.store.list_records()
+        dimension_values = {
+            dimension: sorted({
+                str(row[dimension]).strip()
+                for row in records
+                if str(row.get(dimension, "")).strip()
+            })
+            for dimension in ("region", "product", "channel")
+        }
+        question_lower = question.casefold()
+        expanded_calls: list[dict[str, Any]] = list(calls)
+        for call in calls:
+            function = call.get("function") or {}
+            if function.get("name") != "calculate_bi_metric":
+                continue
+            try:
+                arguments = json.loads(function.get("arguments") or "{}")
+            except json.JSONDecodeError:
+                continue
+            metric = arguments.get("metric")
+            filters = arguments.get("filters") or {}
+            if not isinstance(arguments, dict) or not isinstance(metric, str) or not metric.startswith("average_"):
+                continue
+            for dimension, known_values in dimension_values.items():
+                requested_values = [
+                    value for value in known_values
+                    if re.search(rf"(?:^|[^a-z0-9]){re.escape(value.casefold())}(?:$|[^a-z0-9])", question_lower)
+                ]
+                if len(requested_values) < 2:
+                    continue
+                selected_values = {
+                    str(filters.get(dimension, "")).strip().casefold()
+                }
+                for selected_call in calls:
+                    selected_function = selected_call.get("function") or {}
+                    try:
+                        selected_arguments = json.loads(selected_function.get("arguments") or "{}")
+                    except json.JSONDecodeError:
+                        continue
+                    selected_filters = selected_arguments.get("filters") or {}
+                    if (
+                        selected_arguments.get("metric") == metric
+                        and isinstance(selected_filters, dict)
+                        and dimension in selected_filters
+                    ):
+                        selected_values.add(str(selected_filters[dimension]).strip().casefold())
+                for requested_value in requested_values:
+                    if requested_value.casefold() in selected_values:
+                        continue
+                    expanded_arguments = {
+                        "metric": metric,
+                        "filters": {
+                            **filters,
+                            dimension: requested_value,
+                        },
+                    }
+                    expanded_calls.append({
+                        "id": f"auto-{len(expanded_calls)}",
+                        "type": "function",
+                        "function": {
+                            "name": "calculate_bi_metric",
+                            "arguments": json.dumps(expanded_arguments),
+                        },
+                    })
+        calls = expanded_calls
         max_calls = int(self.settings.rules.get("metrics", {}).get("max_tool_calls", 8))
         if len(calls) > max_calls:
             raise LLMError(f"The model requested more than {max_calls} metric tool calls; narrow the request")

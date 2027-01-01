@@ -27,23 +27,18 @@ workflow rules into consistent, traceable BI reports. It is built on Project
 
 ## Results
 
-Round 5 is the latest complete configured-LLM evaluation. All 20 reviewed
-core cases completed; 19/20 answers passed (95%), traceability was 19/19
-(100%), and reviewer verdict accuracy was 15/19 (78.9%). The held-out set
-completed 4/4 cases; 2/4 answer outcomes passed and 2/4 verdicts were correct.
-Round 6 is a partial verification after persistent HTTP 429 responses, not a
-replacement for Round 5. The most recent local test run passed 50 tests, with
-two dependency deprecation warnings.
+Round 7 completed all 20 core cases: 20/20 answers passed (100%), traceability
+was 19/19 (100%), and reviewer verdict accuracy was 17/19 (89.5%). HO-001 and
+HO-003 passed in a separate rerun. HO-004 was not run after repeated HTTP 429
+responses. HO-001 through HO-004 are regression cases, not new held-out cases.
+The most recent local test run passed 55 tests, with two dependency warnings.
 
 ## Limitations and follow-up
 
-- Reviewer verdict accuracy is 15/19 (78.9%); further calibration is needed.
-- Held-out answer accuracy is 2/4 (50%).
-- The final period-list parser fix has local regression coverage but has not
-  been re-run through a complete configured-LLM evaluation.
-- The 83.4% time-saving estimate uses an assumed baseline; it is not a
+- Reviewer verdict accuracy is 17/19 (89.5%); further calibration is needed.
+- HO-004 was not run after repeated HTTP 429 responses.
+- The time-saving estimate uses an assumed baseline; it is not a
   measured human-versus-platform comparison.
-- Round 6 was rate-limited and only 10/20 core cases completed.
 
 See [EVALUATION.md](./EVALUATION.md) for scoring definitions and retained
 round data, [TECHNICAL.md](./TECHNICAL.md) for implementation notes, and

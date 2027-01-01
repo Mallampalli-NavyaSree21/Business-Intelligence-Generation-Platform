@@ -6,7 +6,7 @@ from pathlib import Path
 
 import httpx
 
-from agents import EvidenceItem, Finding, LLMClient, WorkflowPipeline, _detect_cross_doc_conflicts
+from agents import EvidenceItem, Finding, LLMClient, LLMError, WorkflowPipeline, _detect_cross_doc_conflicts
 from config import Settings
 from search import BM25Index, tokenize
 from store import Store
@@ -62,6 +62,52 @@ def test_stemming_matches_reported_and_reports() -> None:
     assert "report" in tokenize("reported")
     assert "report" in tokenize("reports")
     assert "report" in tokenize("report")
+
+
+def test_heldout_conflict_fixture_preserves_declared_document_id(tmp_path: Path) -> None:
+    store = Store(_settings(tmp_path))
+    content = (
+        "# BI-HOCONFLICT: South Product Revenue\n\n"
+        "Document ID: BI-HOCONFLICT\n\n"
+        "South Process Automation revenue in March 2026 was 120000.00.\n"
+    ).encode("utf-8")
+
+    result = store.ingest_document("HO-003.md", content)
+
+    assert result["status"] == "ingested"
+    assert result["doc_id"] == "BI-HOCONFLICT"
+
+
+def test_repeated_429_stops_after_second_response(tmp_path: Path) -> None:
+    cfg = _settings(tmp_path)
+    cfg = Settings(
+        llm_base_url=cfg.llm_base_url,
+        llm_api_key=cfg.llm_api_key,
+        llm_model=cfg.llm_model,
+        db_path=tmp_path / "rate.db",
+        max_retries=4,
+        retry_backoff=0.0,
+    )
+    calls = {"count": 0}
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        calls["count"] += 1
+        return httpx.Response(429, headers={"Retry-After": "0"})
+
+    client = LLMClient(
+        cfg,
+        transport=httpx.MockTransport(handler),
+        sleep_fn=lambda _: None,
+    )
+
+    try:
+        client.chat_completion([{"role": "user", "content": "test"}])
+    except LLMError as exc:
+        assert "Repeated HTTP 429" in str(exc)
+    else:
+        raise AssertionError("Expected repeated 429 to stop")
+
+    assert calls["count"] == 2
 
 
 def test_multi_doc_business_rule_retrieval_and_conflict_flag(tmp_path: Path) -> None:

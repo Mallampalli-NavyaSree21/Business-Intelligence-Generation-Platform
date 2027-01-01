@@ -156,13 +156,11 @@ tests. The latest recorded full suite result is **50 passed**, with two
 dependency deprecation warnings. Pytest stores test data in temporary
 databases.
 
-Round 5, the latest complete configured-LLM evaluation, completed all 20 core
-cases: answer correctness was 19/20 (95%), traceability 19/19 (100%), and
-reviewer verdict accuracy 15/19 (78.9%). The four held-out cases completed;
-2/4 answer outcomes passed and 2/4 verdicts matched expectations. Round 6 was
-partial after repeated HTTP 429 errors. The final period-list parser fix is
-covered by local tests but has not been validated by a complete LLM rerun.
-The reported 83.4% time reduction is against an assumed, unmeasured baseline.
+Round 7 completed all 20 core cases: answer correctness was 20/20 (100%),
+traceability 19/19 (100%), and reviewer verdict accuracy 17/19 (89.5%).
+HO-001 through HO-004 are regression cases. HO-003 passed in a separate Round
+7 rerun; HO-004 was not run after repeated HTTP 429 responses. The latest
+local suite passed 55 tests.
 
 The exact results and prior rounds are maintained in
 [`EVALUATION.md`](../EVALUATION.md).

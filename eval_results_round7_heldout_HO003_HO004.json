@@ -1,0 +1,130 @@
+[
+  {
+    "id": "HO-003",
+    "category": "conflict",
+    "case_type": "heldout",
+    "expected_answer": "The source row REC-019 computes South Process Automation revenue as 97000.00, while the BI report states 120000.00; the sources conflict and require review.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 180,
+    "run_id": "RUN-F3BCE4D840",
+    "status": "awaiting_approval",
+    "duration_ms": 18741.16,
+    "attempt_count": 6,
+    "retries": 1,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 1,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-HOCONFLICT",
+        "REC-019"
+      ],
+      "cited_ids": [
+        "BI-HOCONFLICT#C001",
+        "REC-019"
+      ],
+      "matched_terms": [
+        "South",
+        "97000.00",
+        "120000.00",
+        "conflict"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "expected_verdict": "needs_review",
+      "actual_verdict": "needs_review",
+      "verdict_correct": true,
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "There is a direct conflict between the report chunk BI-HOCONFLICT#C001 and the structured CSV record REC-019 regarding the South Process Automation revenue in March 2026. The report states the revenue was 120000.00, while the CSV record and computed metric value state it was 97000.00.",
+    "observed_insights": [
+      "Report chunk BI-HOCONFLICT#C001 states South Process Automation revenue in March 2026 was 120000.00.",
+      "CSV record REC-019 indicates South Process Automation revenue for period 2026-03 was 97000.00 with 330 units, 64000.00 cost, channel Direct, owner Marcus Chen, and updated on 2026-04-07."
+    ],
+    "observed_findings": [
+      {
+        "claim": "South Process Automation revenue in March 2026 was reported as 120000.00 in the report document.",
+        "source_ids": [
+          "BI-HOCONFLICT#C001"
+        ],
+        "status": "unsupported",
+        "note": "States a conflicting figure compared to the records.",
+        "metric_ids": []
+      },
+      {
+        "claim": "South Process Automation revenue in March 2026 (period 2026-03) was recorded as 97000.00 in the CSV records.",
+        "source_ids": [
+          "REC-019"
+        ],
+        "status": "supported",
+        "note": "Includes additional details: channel Direct, units 330, cost 64000.00, owner Marcus Chen, updated 2026-04-07.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Conflict between document BI-HOCONFLICT (120000.00) and source record REC-019 / metric METRIC-001 (97000.00) for South Process Automation revenue in March 2026."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "BI-HOCONFLICT#C001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['1.2E+5'] are not supported by the cited Python metric or reproducible from cited source rows."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['1.2E+5'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "BI-HOCONFLICT#C001",
+          "REC-019"
+        ],
+        "severity": "error",
+        "reason": "Document-versus-metric conflict: The document asserts a revenue of 120000.00 for South Process Automation in March 2026, but the source row REC-019 and computed metric show 97000.00."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "HO-004",
+    "category": "unsupported_missing",
+    "case_type": "heldout",
+    "expected_answer": "Unanswerable: the supplied BI data contains no customer segment or retention measurements.",
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 5427.05,
+    "attempt_count": 2,
+    "retries": 1,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 2,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "observed_summary": null,
+    "observed_insights": [],
+    "observed_findings": [],
+    "actual_answerable": null,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": "LLMError: Repeated HTTP 429 responses; stopping evaluation after 2 rate limits"
+  }
+]

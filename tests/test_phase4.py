@@ -202,6 +202,106 @@ def test_metric_filters_accept_month_names_and_month_ranges(tmp_path: Path) -> N
     assert abbreviated_list_average["result"]["row_count"] == 6
 
 
+def test_average_comparison_expands_missing_region_from_question(tmp_path: Path) -> None:
+    settings = _settings(tmp_path)
+    store = Store(settings)
+    store.ingest_sample_data()
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(
+            200,
+            json={
+                "choices": [
+                    {
+                        "message": {
+                            "tool_calls": [
+                                {
+                                    "id": "north-only",
+                                    "type": "function",
+                                    "function": {
+                                        "name": "calculate_bi_metric",
+                                        "arguments": json.dumps(
+                                            {
+                                                "metric": "average_cost",
+                                                "filters": {
+                                                    "region": "North",
+                                                    "period": "March 2026",
+                                                },
+                                            }
+                                        ),
+                                    },
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+        )
+
+    llm = LLMClient(
+        settings,
+        transport=httpx.MockTransport(handler),
+        sleep_fn=lambda _: None,
+    )
+    pipeline = WorkflowPipeline(store=store, llm=llm, settings=settings)
+    results, _tool_log = pipeline._run_metric_tools(
+        "Compare average cost per record for North and South in March 2026.",
+        "",
+        PlanOutput(goal="Compare regional average cost", subqueries=["North and South March cost"], needs_csv=True),
+    )
+
+    assert [result["arguments"]["filters"]["region"] for result in results] == ["North", "South"]
+    assert [result["result"]["value"] for result in results] == ["78500.00", "62500.00"]
+
+
+def test_combined_dimension_filter_matches_contained_product_name(tmp_path: Path) -> None:
+    settings = _settings(tmp_path)
+    store = Store(settings)
+    store.ingest_sample_data()
+    pipeline = WorkflowPipeline(store=store, settings=settings)
+
+    result = pipeline._calculate_metric(
+        {
+            "metric": "sum_revenue",
+            "filters": {
+                "product": "West Data Services",
+                "period": "March 2026",
+            },
+        },
+        "METRIC-COMBINED-FILTER",
+    )
+
+    assert result["result"]["value"] == "173000.00"
+    assert result["source_ids"] == ["REC-016"]
+
+
+def test_average_cost_comparison_filters_regions_in_march(tmp_path: Path) -> None:
+    settings = _settings(tmp_path)
+    store = Store(settings)
+    store.ingest_sample_data()
+    pipeline = WorkflowPipeline(store=store, settings=settings)
+
+    north = pipeline._calculate_metric(
+        {
+            "metric": "average_cost",
+            "filters": {"region": "North", "period": "March 2026"},
+        },
+        "METRIC-NORTH-COST",
+    )
+    south = pipeline._calculate_metric(
+        {
+            "metric": "average_cost",
+            "filters": {"region": "South", "period": "March 2026"},
+        },
+        "METRIC-SOUTH-COST",
+    )
+
+    assert north["result"]["value"] == "78500.00"
+    assert north["result"]["row_count"] == 2
+    assert south["result"]["value"] == "62500.00"
+    assert south["result"]["row_count"] == 2
+
+
 def test_period_change_is_computed_and_years_are_not_metric_values(tmp_path: Path) -> None:
     settings = _settings(tmp_path)
     store = Store(settings)

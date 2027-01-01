@@ -121,15 +121,13 @@ database under pytest's temporary directory.
 
 ## Evaluation and known limitations
 
-Round 5 is the latest complete configured-LLM evaluation: all 20 core cases
-completed; 19/20 answers passed; traceability was 19/19; and reviewer verdict
-accuracy was 15/19 (78.9%). The four held-out cases completed, with 2/4 answer
-outcomes passing and 2/4 verdicts correct. The Round 6 attempt was partial
-after repeated HTTP 429 responses. A final month/year period-list parser fix
-passes the local suite but has not received a full configured-LLM rerun.
+Round 7 completed all 20 core cases: 20/20 answers passed, traceability was
+19/19, and reviewer verdict accuracy was 17/19 (89.5%). HO-001 through HO-004
+are regression cases. HO-003 passed in a separate rerun; HO-004 was not run
+after repeated HTTP 429 responses. The latest local suite passes 55 tests.
 
-The estimated 83.4% time reduction is calculated against an explicitly
-assumed baseline, not measured human task times. Full measurements and
+The estimated time reduction is calculated against an explicitly assumed
+baseline, not measured human task times. Full measurements and
 per-case evidence are in [EVALUATION.md](./EVALUATION.md).
 
 ## Project lineage

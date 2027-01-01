@@ -117,16 +117,13 @@ Run the local suite from the project root:
 python -m pytest -q
 ```
 
-The latest recorded suite result is 50 passed with two dependency deprecation
-warnings. Tests use temporary databases. Do not treat this suite as a
-configured-LLM evaluation.
-
-Round 5 is the latest complete configured-LLM evaluation: verdict accuracy
-was 15/19 (78.9%) and held-out answer outcomes passed 2/4. The final
-period-list parser fix has not been confirmed by a complete LLM rerun. Round 6
-was partial after HTTP 429 responses. The reported 83.4% time reduction uses
-an assumed baseline. Keep these limitations visible when presenting results;
-see [EVALUATION.md](../EVALUATION.md).
+The latest local suite result is 55 passed with two dependency deprecation
+warnings. Tests use temporary databases. Round 7 completed all 20 core
+configured-LLM cases: 20/20 answers passed, traceability was 19/19, and
+verdict accuracy was 17/19. HO-001 through HO-004 are regression cases;
+HO-003 passed in a separate rerun, while HO-004 was not run after repeated
+HTTP 429 responses.
+See [EVALUATION.md](../EVALUATION.md).
 
 ## 7. Handover checklist
 

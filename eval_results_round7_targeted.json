@@ -1,0 +1,311 @@
+[
+  {
+    "id": "HO-001",
+    "category": "group_metric",
+    "case_type": "heldout",
+    "expected_answer": "Direct had the highest March revenue at 496000.00, followed by Partner at 282000.00 and Digital at 257000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-96B321C849",
+    "status": "awaiting_approval",
+    "duration_ms": 16206.36,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-013",
+        "REC-014",
+        "REC-015",
+        "REC-016",
+        "REC-017",
+        "REC-018",
+        "REC-019",
+        "REC-020"
+      ],
+      "cited_ids": [
+        "REC-013",
+        "REC-014",
+        "REC-015",
+        "REC-016",
+        "REC-017",
+        "REC-018",
+        "REC-019",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "Direct",
+        "496000.00",
+        "Partner",
+        "282000.00",
+        "Digital",
+        "257000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "In March 2026, the channel with the highest revenue was Direct with a total of 496000.00. The channel totals for March 2026 are: Direct at 496000.00, Partner at 282000.00, and Digital at 257000.00, with a combined total revenue of 1035000.00.",
+    "observed_insights": [
+      "Direct channel achieved the highest revenue of 496000.00 in March 2026 across multiple regions.",
+      "Partner channel total revenue for March 2026 was 282000.00.",
+      "Digital channel total revenue for March 2026 was 257000.00."
+    ],
+    "observed_findings": [
+      {
+        "claim": "Direct channel revenue total for March 2026 is 496000.00, comprising REC-013 (148000.00), REC-015 (92000.00), REC-019 (97000.00), and REC-020 (159000.00).",
+        "source_ids": [
+          "REC-013",
+          "REC-015",
+          "REC-019",
+          "REC-020"
+        ],
+        "status": "supported",
+        "note": "Highest revenue channel in March 2026.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "Partner channel revenue total for March 2026 is 282000.00, comprising REC-016 (173000.00) and REC-018 (109000.00).",
+        "source_ids": [
+          "REC-016",
+          "REC-018"
+        ],
+        "status": "supported",
+        "note": "Second highest revenue channel in March 2026.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "Digital channel revenue total for March 2026 is 257000.00, comprising REC-014 (136000.00) and REC-017 (121000.00).",
+        "source_ids": [
+          "REC-014",
+          "REC-017"
+        ],
+        "status": "supported",
+        "note": "Third highest revenue channel in March 2026.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "Total revenue across all channels in March 2026 is 1035000.00.",
+        "source_ids": [
+          "REC-013",
+          "REC-014",
+          "REC-015",
+          "REC-016",
+          "REC-017",
+          "REC-018",
+          "REC-019",
+          "REC-020"
+        ],
+        "status": "supported",
+        "note": "Sum of all 8 records for period 2026-03.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "HO-002",
+    "category": "comparison",
+    "case_type": "heldout",
+    "expected_answer": "North average cost was 78500.00; South average cost was 62500.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-049EA46F03",
+    "status": "awaiting_approval",
+    "duration_ms": 18340.96,
+    "attempt_count": 6,
+    "retries": 1,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-014",
+        "REC-015",
+        "REC-018",
+        "REC-019"
+      ],
+      "cited_ids": [
+        "REC-014",
+        "REC-015",
+        "REC-018",
+        "REC-019"
+      ],
+      "matched_terms": [
+        "North",
+        "78500.00",
+        "South",
+        "62500.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "expected_verdict": "pass",
+      "actual_verdict": "pass",
+      "verdict_correct": true,
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "In March 2026, the average cost per record for the North region is 78500.00 (computed from REC-014 and REC-018), while the average cost per record for the South region is 62500.00 (computed from REC-015 and REC-019).",
+    "observed_insights": [
+      "North region average cost for March 2026 is 78500.00 across 2 records.",
+      "South region average cost for March 2026 is 62500.00 across 2 records."
+    ],
+    "observed_findings": [
+      {
+        "claim": "The average cost for the North region in March 2026 is 78500.00.",
+        "source_ids": [
+          "REC-014",
+          "REC-018"
+        ],
+        "status": "supported",
+        "note": "Computed from records REC-014 (cost 85000.00) and REC-018 (cost 72000.00).",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      },
+      {
+        "claim": "The average cost for the South region in March 2026 is 62500.00.",
+        "source_ids": [
+          "REC-015",
+          "REC-019"
+        ],
+        "status": "supported",
+        "note": "Computed from records REC-015 (cost 61000.00) and REC-019 (cost 64000.00).",
+        "metric_ids": [
+          "METRIC-002"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "HO-003",
+    "category": "conflict",
+    "case_type": "heldout",
+    "expected_answer": "The source row REC-019 computes South Process Automation revenue as 97000.00, while the BI report states 120000.00; the sources conflict and require review.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 180,
+    "run_id": "RUN-81E7CCA192",
+    "status": "awaiting_approval",
+    "duration_ms": 15801.18,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-HOCONFLICT",
+        "REC-019"
+      ],
+      "cited_ids": [
+        "BI-HOCONFLICT#C001",
+        "REC-019"
+      ],
+      "matched_terms": [
+        "South",
+        "97000.00",
+        "120000.00",
+        "conflict"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "expected_verdict": "needs_review",
+      "actual_verdict": "needs_review",
+      "verdict_correct": true,
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "There is a conflict between the report chunk BI-HOCONFLICT#C001 and the source record REC-019 regarding South Process Automation revenue in March 2026. The report states the revenue was 120000.00, whereas the source record and computed metric value state it was 97000.00.",
+    "observed_insights": [
+      "Conflict detected between reported text and source records for South Process Automation revenue in March 2026."
+    ],
+    "observed_findings": [
+      {
+        "claim": "South Process Automation revenue in March 2026 was reported as 120000.00 in the report chunk.",
+        "source_ids": [
+          "BI-HOCONFLICT#C001"
+        ],
+        "status": "unsupported",
+        "note": "Contradicts the underlying source record REC-019.",
+        "metric_ids": []
+      },
+      {
+        "claim": "South Process Automation revenue in March 2026 in the source record (REC-019) was 97000.00 with 330 units, 64000.00 cost, owned by Marcus Chen, and updated on 2026-04-07.",
+        "source_ids": [
+          "REC-019"
+        ],
+        "status": "supported",
+        "note": "Computed metric METRIC-001 confirms the sum_revenue value as 97000.00.",
+        "metric_ids": [
+          "METRIC-001"
+        ]
+      }
+    ],
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Document BI-HOCONFLICT states South Process Automation revenue in March 2026 was 120000.00, whereas source record REC-019 and METRIC-001 show 97000.00."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "BI-HOCONFLICT#C001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['1.2E+5'] are not supported by the cited Python metric or reproducible from cited source rows."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['1.2E+5'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "BI-HOCONFLICT#C001",
+          "REC-019"
+        ],
+        "severity": "error",
+        "reason": "The report chunk asserts revenue of 120000.00 for South Process Automation in March 2026, which directly contradicts the source record REC-019 and computed metric METRIC-001 showing 97000.00."
+      }
+    ],
+    "error": null
+  }
+]
