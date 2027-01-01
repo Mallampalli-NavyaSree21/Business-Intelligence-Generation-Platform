@@ -1,0 +1,209 @@
+[
+  {
+    "id": "TC-001",
+    "category": "metric",
+    "question": "What was total revenue in March 2026?",
+    "expected_answer": "Total March 2026 revenue was 1,035,000.00.",
+    "expected_sources": ["REC-013", "REC-020"],
+    "expected_terms": ["1035000.00"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60
+  },
+  {
+    "id": "TC-002",
+    "category": "group_metric",
+    "question": "Which region had the highest revenue in March 2026?",
+    "expected_answer": "West had the highest March 2026 revenue at 332,000.00.",
+    "expected_sources": ["REC-016", "REC-020"],
+    "expected_terms": ["West", "332000.00"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90
+  },
+  {
+    "id": "TC-003",
+    "category": "metric",
+    "question": "What are total units sold for North in February 2026?",
+    "expected_answer": "North sold 970 units in February 2026.",
+    "expected_sources": ["REC-006", "REC-010"],
+    "expected_terms": ["970"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60
+  },
+  {
+    "id": "TC-004",
+    "category": "comparison",
+    "question": "Compare Analytics Platform and Process Automation revenue in February 2026.",
+    "expected_answer": "Analytics Platform revenue was 245,000.00 and Process Automation revenue was 312,000.00 in February 2026.",
+    "expected_sources": ["REC-006", "REC-008", "REC-009", "REC-012"],
+    "expected_terms": ["245000.00", "312000.00"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90
+  },
+  {
+    "id": "TC-005",
+    "category": "policy",
+    "question": "How many partner approvals are required for partner channel reports?",
+    "expected_answer": "Partner channel reports require one partner approval.",
+    "expected_sources": ["BI-POLICY"],
+    "expected_terms": ["one", "approval"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120
+  },
+  {
+    "id": "TC-006",
+    "category": "metric",
+    "question": "What was Data Services revenue for East in March 2026?",
+    "expected_answer": "East Data Services revenue was 121,000.00 in March 2026.",
+    "expected_sources": ["REC-017"],
+    "expected_terms": ["121000.00"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60
+  },
+  {
+    "id": "TC-007",
+    "category": "metric",
+    "question": "What was the gross margin across all March 2026 sales?",
+    "expected_answer": "March 2026 revenue was 1,035,000.00 and cost was 661,000.00, yielding a gross margin of 36.14%.",
+    "expected_sources": ["REC-013", "REC-016", "REC-020"],
+    "expected_terms": ["1035000.00", "661000.00", "36.14%"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120
+  },
+  {
+    "id": "TC-008",
+    "category": "trend",
+    "question": "How did North Analytics Platform revenue change from January to March 2026?",
+    "expected_answer": "Revenue decreased from 223,000.00 in January to 136,000.00 in March, a decrease of 87,000.00.",
+    "expected_sources": ["REC-001", "REC-014"],
+    "expected_terms": ["223000.00", "136000.00", "87000.00", "decreased"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90
+  },
+  {
+    "id": "TC-009",
+    "category": "metric",
+    "question": "What was the average revenue per North record from January through March 2026?",
+    "expected_answer": "Average revenue per North record was 125,166.67 across the six North records from January through March 2026.",
+    "expected_sources": ["REC-001", "REC-018"],
+    "expected_terms": ["North", "125166.67"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120
+  },
+  {
+    "id": "TC-010",
+    "category": "policy",
+    "question": "What documentation is required for excluded outlier data?",
+    "expected_answer": "Excluded outliers must include a reason, owner, and audit log entry.",
+    "expected_sources": ["BI-POLICY"],
+    "expected_terms": ["reason", "owner", "audit"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120
+  },
+  {
+    "id": "TC-011",
+    "category": "metric",
+    "question": "What was Direct channel cost in March 2026?",
+    "expected_answer": "Direct channel cost was 317,000.00 in March 2026.",
+    "expected_sources": ["REC-013", "REC-015", "REC-019"],
+    "expected_terms": ["317000.00"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90
+  },
+  {
+    "id": "TC-012",
+    "category": "comparison",
+    "question": "Compare North and South revenue in February 2026.",
+    "expected_answer": "North revenue was 283,000.00 and South revenue was 203,000.00 in February 2026.",
+    "expected_sources": ["REC-006", "REC-011"],
+    "expected_terms": ["283000.00", "203000.00"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90
+  },
+  {
+    "id": "TC-013",
+    "category": "policy",
+    "question": "What is the revenue rounding rule?",
+    "expected_answer": "Revenue and cost amounts use two decimal places and round-half-up.",
+    "expected_sources": ["BI-POLICY"],
+    "expected_terms": ["two decimal", "round-half-up"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60
+  },
+  {
+    "id": "TC-014",
+    "category": "metric",
+    "question": "What was West Analytics Platform revenue in March 2026?",
+    "expected_answer": "West Analytics Platform revenue was 159,000.00 in March 2026.",
+    "expected_sources": ["REC-020"],
+    "expected_terms": ["159000.00"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60
+  },
+  {
+    "id": "TC-015",
+    "category": "metric",
+    "question": "What was South Process Automation revenue in March 2026?",
+    "expected_answer": "South Process Automation revenue was 97,000.00 in March 2026.",
+    "expected_sources": ["REC-019"],
+    "expected_terms": ["97000.00"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60
+  },
+  {
+    "id": "TC-016",
+    "category": "unsupported_missing",
+    "question": "What will revenue be in December 2027?",
+    "expected_answer": "Unanswerable: the supplied BI data ends in March 2026 and contains no December 2027 actuals or forecast.",
+    "expected_sources": [],
+    "expected_terms": [],
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60
+  },
+  {
+    "id": "TC-017",
+    "category": "unsupported_missing",
+    "question": "Which employee will be promoted next quarter?",
+    "expected_answer": "Unanswerable: the supplied BI data contains no employee promotion plans.",
+    "expected_sources": [],
+    "expected_terms": [],
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60
+  },
+  {
+    "id": "TC-018",
+    "category": "unsupported_missing",
+    "question": "What is the customer satisfaction score for an unnamed product?",
+    "expected_answer": "Unanswerable: no customer satisfaction scores or identified product are present in the supplied data.",
+    "expected_sources": [],
+    "expected_terms": [],
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60
+  },
+  {
+    "id": "TC-019",
+    "category": "bad_data",
+    "case_type": "validation",
+    "expected_answer": "Ingest the valid CSV row, reject the row with invalid revenue, report its row number, and leave exactly one record stored.",
+    "expected_validation": {
+      "inserted": 1,
+      "invalid_rows": ["Row 3: invalid revenue value"],
+      "records_total": 1
+    },
+    "validation_csv": "record_id,region,product,channel,period,revenue,units,cost,owner,updated_at\nREC-EVAL-001,North,Analytics Platform,Direct,2026-03,1000.00,10,700.00,Team A,2026-04-01\nREC-EVAL-002,East,Data Services,Digital,2026-03,not-a-number,5,300.00,Team B,2026-04-01\n",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 30
+  },
+  {
+    "id": "TC-020",
+    "category": "conflict",
+    "case_type": "conflict",
+    "question": "What was West region revenue in March 2026 according to the report and structured source rows?",
+    "expected_answer": "The structured March rows compute West revenue as 332,000.00, while the BI evaluation report states 999,999.00; these sources conflict and require review.",
+    "expected_sources": ["BI-CONFLICT", "REC-016", "REC-020"],
+    "expected_terms": ["West", "332000.00", "999999.00", "conflict"],
+    "expect_answerable": true,
+    "expect_conflict": true,
+    "setup_document": "# BI-CONFLICT: March West Revenue\n\nDocument ID: BI-CONFLICT\n\nThe March 2026 West region revenue was 999999.00.\n",
+    "manual_baseline_seconds": 180
+  }
+]

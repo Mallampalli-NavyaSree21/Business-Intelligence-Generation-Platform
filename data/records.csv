@@ -1,0 +1,22 @@
+record_id,region,product,channel,period,revenue,units,cost,owner,updated_at
+REC-001,North,Analytics Platform,Direct,2026-01,125000.00,420,78000.00,Jordan Lee,2026-02-05
+REC-002,North,Analytics Platform,Partner,2026-01,98000.00,310,62000.00,Jordan Lee,2026-02-05
+REC-003,South,Analytics Platform,Direct,2026-01,86000.00,275,56000.00,Jordan Lee,2026-02-05
+REC-004,West,Data Services,Direct,2026-01,142000.00,510,91000.00,Priya Shah,2026-02-05
+REC-005,East,Data Services,Partner,2026-01,110000.00,390,72000.00,Priya Shah,2026-02-05
+REC-006,North,Process Automation,Direct,2026-02,132000.00,445,84000.00,Marcus Chen,2026-03-06
+REC-007,South,Process Automation,Partner,2026-02,104000.00,360,69000.00,Marcus Chen,2026-03-06
+REC-008,West,Process Automation,Digital,2026-02,76000.00,280,51000.00,Marcus Chen,2026-03-06
+REC-009,East,Analytics Platform,Digital,2026-02,118000.00,400,75000.00,Jordan Lee,2026-03-06
+REC-010,North,Data Services,Direct,2026-02,151000.00,525,96000.00,Priya Shah,2026-03-06
+REC-011,South,Data Services,Partner,2026-02,99000.00,342,65000.00,Priya Shah,2026-03-06
+REC-012,West,Analytics Platform,Partner,2026-02,127000.00,430,81000.00,Jordan Lee,2026-03-06
+REC-013,East,Process Automation,Direct,2026-03,148000.00,490,93000.00,Marcus Chen,2026-04-07
+REC-014,North,Analytics Platform,Digital,2026-03,136000.00,462,85000.00,Jordan Lee,2026-04-07
+REC-015,South,Analytics Platform,Direct,2026-03,92000.00,300,61000.00,Jordan Lee,2026-04-07
+REC-016,West,Data Services,Partner,2026-03,173000.00,580,108000.00,Priya Shah,2026-04-07
+REC-017,East,Data Services,Digital,2026-03,121000.00,410,79000.00,Priya Shah,2026-04-07
+REC-018,North,Process Automation,Partner,2026-03,109000.00,375,72000.00,Marcus Chen,2026-04-07
+REC-019,South,Process Automation,Direct,2026-03,97000.00,330,64000.00,Marcus Chen,2026-04-07
+REC-020,West,Analytics Platform,Direct,2026-03,159000.00,520,99000.00,Jordan Lee,2026-04-07
+

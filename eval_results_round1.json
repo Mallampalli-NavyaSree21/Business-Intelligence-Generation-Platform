@@ -1,0 +1,508 @@
+[
+  {
+    "id": "TC-001",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "Total March 2026 revenue was 1,035,000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 10934.75,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'period': 'March 2026'}"
+  },
+  {
+    "id": "TC-002",
+    "category": "group_metric",
+    "case_type": "question",
+    "expected_answer": "West had the highest March 2026 revenue at 332,000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 11591.76,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'period': 'March 2026'}"
+  },
+  {
+    "id": "TC-003",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "North sold 970 units in February 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 8814.23,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'region': 'North', 'period': 'February 2026'}"
+  },
+  {
+    "id": "TC-004",
+    "category": "comparison",
+    "case_type": "question",
+    "expected_answer": "Analytics Platform revenue was 245,000.00 and Process Automation revenue was 312,000.00 in February 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 8782.58,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'period': 'February 2026'}"
+  },
+  {
+    "id": "TC-005",
+    "category": "policy",
+    "case_type": "question",
+    "expected_answer": "Partner channel reports require one partner approval.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": "RUN-1B81D28024",
+    "status": "awaiting_approval",
+    "duration_ms": 18455.9,
+    "attempt_count": 5,
+    "retries": 1,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-POLICY"
+      ],
+      "cited_ids": [
+        "BI-POLICY#C001"
+      ],
+      "matched_terms": [
+        "one",
+        "approval"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "error": null
+  },
+  {
+    "id": "TC-006",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "East Data Services revenue was 121,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 4766.42,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'region': 'East', 'period': 'March 2026', 'product': 'Data Services'}"
+  },
+  {
+    "id": "TC-007",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "March 2026 revenue was 1,035,000.00 and cost was 661,000.00, yielding a gross margin of 36.14%.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 25934.34,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'period': 'March 2026'}"
+  },
+  {
+    "id": "TC-008",
+    "category": "trend",
+    "case_type": "question",
+    "expected_answer": "Revenue decreased from 223,000.00 in January to 136,000.00 in March, a decrease of 87,000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-8AF27C7653",
+    "status": "awaiting_approval",
+    "duration_ms": 13287.6,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "invalid_or_incomplete",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-001",
+        "REC-014"
+      ],
+      "cited_ids": [
+        "REC-001",
+        "REC-002",
+        "REC-014"
+      ],
+      "matched_terms": [
+        "223000.00",
+        "136000.00"
+      ],
+      "missed_terms": [
+        "87000.00",
+        "decreased"
+      ],
+      "term_ratio": 0.5,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "error": null
+  },
+  {
+    "id": "TC-009",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "Average revenue per North record was 125,166.67 across the six North records from January through March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 9364.84,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'period': 'Jan-Mar 2026', 'region': 'North'}"
+  },
+  {
+    "id": "TC-010",
+    "category": "policy",
+    "case_type": "question",
+    "expected_answer": "Excluded outliers must include a reason, owner, and audit log entry.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": "RUN-BFD3947518",
+    "status": "awaiting_approval",
+    "duration_ms": 15391.39,
+    "attempt_count": 4,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-POLICY"
+      ],
+      "cited_ids": [
+        "BI-POLICY#C001"
+      ],
+      "matched_terms": [
+        "reason",
+        "owner",
+        "audit"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "error": null
+  },
+  {
+    "id": "TC-011",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "Direct channel cost was 317,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 12102.93,
+    "attempt_count": 4,
+    "retries": 1,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'period': 'March 2026', 'channel': 'Direct'}"
+  },
+  {
+    "id": "TC-012",
+    "category": "comparison",
+    "case_type": "question",
+    "expected_answer": "North revenue was 283,000.00 and South revenue was 203,000.00 in February 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 7411.05,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'period': 'Feb 2026'}"
+  },
+  {
+    "id": "TC-013",
+    "category": "policy",
+    "case_type": "question",
+    "expected_answer": "Revenue and cost amounts use two decimal places and round-half-up.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-F82633D324",
+    "status": "awaiting_approval",
+    "duration_ms": 873373.78,
+    "attempt_count": 4,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-POLICY"
+      ],
+      "cited_ids": [
+        "BI-POLICY#C001",
+        "DOC-REFERENCE-MATERIAL#C002"
+      ],
+      "matched_terms": [
+        "two decimal",
+        "round-half-up"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "error": null
+  },
+  {
+    "id": "TC-014",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "West Analytics Platform revenue was 159,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 8199.33,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'period': 'March 2026', 'product': 'Analytics Platform', 'region': 'West'}"
+  },
+  {
+    "id": "TC-015",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "South Process Automation revenue was 97,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 5906.28,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'region': 'South', 'period': 'March 2026', 'product': 'Process Automation'}"
+  },
+  {
+    "id": "TC-016",
+    "category": "unsupported_missing",
+    "case_type": "question",
+    "expected_answer": "Unanswerable: the supplied BI data ends in March 2026 and contains no December 2027 actuals or forecast.",
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 10620.92,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'period': 'December 2027'}"
+  },
+  {
+    "id": "TC-017",
+    "category": "unsupported_missing",
+    "case_type": "question",
+    "expected_answer": "Unanswerable: the supplied BI data contains no employee promotion plans.",
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 6923.8,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "LLMError: Planner requested CSV metrics, but the model returned no metric tool calls"
+  },
+  {
+    "id": "TC-018",
+    "category": "unsupported_missing",
+    "case_type": "question",
+    "expected_answer": "Unanswerable: no customer satisfaction scores or identified product are present in the supplied data.",
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 7509.2,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "LLMError: Planner requested CSV metrics, but the model returned no metric tool calls"
+  },
+  {
+    "id": "TC-019",
+    "category": "bad_data",
+    "case_type": "validation",
+    "expected_answer": "Ingest the valid CSV row, reject the row with invalid revenue, report its row number, and leave exactly one record stored.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 30,
+    "run_id": null,
+    "status": "validation_passed",
+    "duration_ms": 50.45,
+    "attempt_count": 0,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [],
+      "cited_ids": [],
+      "matched_terms": [],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": false,
+      "review_status": "validation_passed",
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "error": null
+  },
+  {
+    "id": "TC-020",
+    "category": "conflict",
+    "case_type": "conflict",
+    "expected_answer": "The structured March rows compute West revenue as 332,000.00, while the BI evaluation report states 999,999.00; these sources conflict and require review.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 180,
+    "run_id": null,
+    "status": "failed",
+    "duration_ms": 8386.0,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "failed",
+      "traceable": false
+    },
+    "error": "ValidationError: No source rows match metric filters: {'period': 'March 2026', 'region': 'West'}"
+  }
+]

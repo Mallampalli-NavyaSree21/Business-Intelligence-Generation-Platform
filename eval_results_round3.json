@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "TC-001",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "Total March 2026 revenue was 1,035,000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-A4C7322CD4",
+    "status": "awaiting_approval",
+    "duration_ms": 12271.24,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-013",
+        "REC-020"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-013",
+        "REC-014",
+        "REC-015",
+        "REC-016",
+        "REC-017",
+        "REC-018",
+        "REC-019",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "1035000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "The total revenue in March 2026 across all regions, products, and channels is 1035000.00, derived from 8 distinct records in the records.csv dataset.",
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-002",
+    "category": "group_metric",
+    "case_type": "question",
+    "expected_answer": "West had the highest March 2026 revenue at 332,000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-661A06BB6E",
+    "status": "awaiting_approval",
+    "duration_ms": 14085.85,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-016",
+        "REC-020"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-013",
+        "REC-014",
+        "REC-015",
+        "REC-016",
+        "REC-017",
+        "REC-018",
+        "REC-019",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "West",
+        "332000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "In March 2026, the West region had the highest total revenue with 332000.00, followed by East with 269000.00, North with 245000.00, and South with 189000.00.",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-006', 'records.csv:REC-007', 'records.csv:REC-008']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 1,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 2,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 3,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "records.csv:REC-006",
+          "records.csv:REC-007",
+          "records.csv:REC-008"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-006', 'records.csv:REC-007', 'records.csv:REC-008']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-003",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "North sold 970 units in February 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-D1072B4E8B",
+    "status": "awaiting_approval",
+    "duration_ms": 16599.56,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-006",
+        "REC-010"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-006",
+        "REC-010"
+      ],
+      "matched_terms": [
+        "970"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "Total units sold for the North region in February 2026 are 970.00 across two product lines (Process Automation and Data Services).",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-018', 'records.csv:REC-001', 'records.csv:REC-002', 'records.csv:REC-014']. Report each source's value (including records.csv) with its source ID and flag any conflict.",
+      "Potential cross-document conflict detected (computed_metrics: ['2026', '970.00'], records.csv: ['2026', '445', '525', '970.00']); clarify scope or conflict between sources."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 1,
+        "source_ids": [
+          "REC-006"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 2,
+        "source_ids": [
+          "REC-010"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "records.csv:REC-018",
+          "records.csv:REC-001",
+          "records.csv:REC-002",
+          "records.csv:REC-014"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-018', 'records.csv:REC-001', 'records.csv:REC-002', 'records.csv:REC-014']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "computed_metrics",
+          "records.csv"
+        ],
+        "severity": "warning",
+        "reason": "Potential cross-document conflict detected (computed_metrics: ['2026', '970.00'], records.csv: ['2026', '445', '525', '970.00']); clarify scope or conflict between sources."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-004",
+    "category": "comparison",
+    "case_type": "question",
+    "expected_answer": "Analytics Platform revenue was 245,000.00 and Process Automation revenue was 312,000.00 in February 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-2F7F32EA5C",
+    "status": "awaiting_approval",
+    "duration_ms": 20787.16,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-006",
+        "REC-008",
+        "REC-009",
+        "REC-012"
+      ],
+      "cited_ids": [
+        "REC-006",
+        "REC-007",
+        "REC-008",
+        "REC-009",
+        "REC-012"
+      ],
+      "matched_terms": [
+        "245000.00",
+        "312000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "In February 2026, the total revenue for Analytics Platform was $245,000.00 (comprising East region Digital channel revenue of $118,000.00 and West region Partner channel revenue of $127,000.00). The total revenue for Process Automation in February 2026 was $312,000.00 (comprising North region Direct channel revenue of $132,000.00, South region Partner channel revenue of $104,000.00, and West region Digital channel revenue of $76,000.00).",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['computed_metrics', 'records.csv:REC-001', 'records.csv:REC-002', 'records.csv:REC-003', 'records.csv:REC-014', 'records.csv:REC-013', 'records.csv:REC-018', 'records.csv:REC-019']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "REC-009",
+          "REC-012"
+        ],
+        "severity": "warning",
+        "reason": "Numeric value(s) ['245000.00'] not found verbatim in cited source(s)."
+      },
+      {
+        "claim_index": 1,
+        "source_ids": [
+          "REC-006",
+          "REC-007",
+          "REC-008"
+        ],
+        "severity": "warning",
+        "reason": "Numeric value(s) ['312000.00'] not found verbatim in cited source(s)."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 1,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 2,
+        "source_ids": [
+          "REC-009"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 3,
+        "source_ids": [
+          "REC-012"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 4,
+        "source_ids": [
+          "REC-006"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 5,
+        "source_ids": [
+          "REC-007"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 6,
+        "source_ids": [
+          "REC-008"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['1.04E+5', '1.18E+5', '1.27E+5', '1.32E+5', '2026', '7.6E+4'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "computed_metrics",
+          "records.csv:REC-001",
+          "records.csv:REC-002",
+          "records.csv:REC-003",
+          "records.csv:REC-014",
+          "records.csv:REC-013",
+          "records.csv:REC-018",
+          "records.csv:REC-019"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['computed_metrics', 'records.csv:REC-001', 'records.csv:REC-002', 'records.csv:REC-003', 'records.csv:REC-014', 'records.csv:REC-013', 'records.csv:REC-018', 'records.csv:REC-019']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-005",
+    "category": "policy",
+    "case_type": "question",
+    "expected_answer": "Partner channel reports require one partner approval.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": "RUN-160A011983",
+    "status": "awaiting_approval",
+    "duration_ms": 12439.51,
+    "attempt_count": 4,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-POLICY"
+      ],
+      "cited_ids": [
+        "BI-POLICY#C001"
+      ],
+      "matched_terms": [
+        "one",
+        "approval"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "Partner channel reports require one partner approval according to the BI Reporting Policy.",
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-006",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "East Data Services revenue was 121,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-C3949569EE",
+    "status": "awaiting_approval",
+    "duration_ms": 9872.0,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-017"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-017"
+      ],
+      "matched_terms": [
+        "121000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "The Data Services revenue for the East region in March 2026 was 121,000.00, according to record REC-017 and computed metric METRIC-001.",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-005', 'records.csv:REC-016', 'records.csv:REC-004', 'records.csv:REC-010', 'records.csv:REC-011']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "records.csv:REC-005",
+          "records.csv:REC-016",
+          "records.csv:REC-004",
+          "records.csv:REC-010",
+          "records.csv:REC-011"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-005', 'records.csv:REC-016', 'records.csv:REC-004', 'records.csv:REC-010', 'records.csv:REC-011']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-007",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "March 2026 revenue was 1,035,000.00 and cost was 661,000.00, yielding a gross margin of 36.14%.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": "RUN-98B5097F3F",
+    "status": "awaiting_approval",
+    "duration_ms": 20307.28,
+    "attempt_count": 7,
+    "retries": 2,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 2,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-013",
+        "REC-016",
+        "REC-020"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-013",
+        "REC-014",
+        "REC-015",
+        "REC-016",
+        "REC-017",
+        "REC-018",
+        "REC-019",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "1035000.00",
+        "661000.00",
+        "36.14%"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "The gross margin across all March 2026 sales (period 2026-03) is 36.14%, based on a total revenue of 1035000.00 and total cost of 661000.00 across 8 records.",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['DOC-REFERENCE-MATERIAL']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "DOC-REFERENCE-MATERIAL"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['DOC-REFERENCE-MATERIAL']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-008",
+    "category": "trend",
+    "case_type": "question",
+    "expected_answer": "Revenue decreased from 223,000.00 in January to 136,000.00 in March, a decrease of 87,000.00.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-0A730E23F5",
+    "status": "awaiting_approval",
+    "duration_ms": 10433.33,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": false,
+      "outcome": "invalid_or_incomplete",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-001",
+        "REC-014"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "METRIC-002",
+        "REC-001",
+        "REC-002",
+        "REC-014"
+      ],
+      "matched_terms": [
+        "223000.00",
+        "136000.00"
+      ],
+      "missed_terms": [
+        "87000.00",
+        "decreased"
+      ],
+      "term_ratio": 0.5,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "North Analytics Platform revenue changed from a total of 223000.00 in January 2026 across two channels to 136000.00 in March 2026 across one channel. There is no record available in the evidence for February 2026.",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-003', 'records.csv:REC-009', 'records.csv:REC-012', 'records.csv:REC-015', 'records.csv:REC-020']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 1,
+        "source_ids": [
+          "METRIC-002"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "records.csv:REC-003",
+          "records.csv:REC-009",
+          "records.csv:REC-012",
+          "records.csv:REC-015",
+          "records.csv:REC-020"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-003', 'records.csv:REC-009', 'records.csv:REC-012', 'records.csv:REC-015', 'records.csv:REC-020']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-009",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "Average revenue per North record was 125,166.67 across the six North records from January through March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": "RUN-39D0104DD4",
+    "status": "awaiting_approval",
+    "duration_ms": 11582.55,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-001",
+        "REC-018"
+      ],
+      "cited_ids": [
+        "REC-001",
+        "REC-002",
+        "REC-006",
+        "REC-010",
+        "REC-014",
+        "REC-018"
+      ],
+      "matched_terms": [
+        "North",
+        "125166.67"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "The average revenue per North record from January through March 2026 is 125166.67, based on 6 matching records.",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-003', 'records.csv:REC-004', 'records.csv:REC-005']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "REC-001",
+          "REC-002",
+          "REC-006",
+          "REC-010",
+          "REC-014",
+          "REC-018"
+        ],
+        "severity": "warning",
+        "reason": "Numeric value(s) ['125166.67'] not found verbatim in cited source(s)."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 1,
+        "source_ids": [
+          "REC-001"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 2,
+        "source_ids": [
+          "REC-002"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 3,
+        "source_ids": [
+          "REC-006"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 4,
+        "source_ids": [
+          "REC-010"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 5,
+        "source_ids": [
+          "REC-014"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 6,
+        "source_ids": [
+          "REC-018"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "records.csv:REC-003",
+          "records.csv:REC-004",
+          "records.csv:REC-005"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-003', 'records.csv:REC-004', 'records.csv:REC-005']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-010",
+    "category": "policy",
+    "case_type": "question",
+    "expected_answer": "Excluded outliers must include a reason, owner, and audit log entry.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 120,
+    "run_id": "RUN-CF758B3005",
+    "status": "awaiting_approval",
+    "duration_ms": 10936.17,
+    "attempt_count": 4,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-POLICY"
+      ],
+      "cited_ids": [
+        "BI-POLICY#C001"
+      ],
+      "matched_terms": [
+        "reason",
+        "owner",
+        "audit"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "Excluded outlier data must include a reason, owner, and audit log entry as specified by BI Reporting Policy.",
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-011",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "Direct channel cost was 317,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-569BCED046",
+    "status": "awaiting_approval",
+    "duration_ms": 22223.03,
+    "attempt_count": 7,
+    "retries": 2,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 2,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-013",
+        "REC-015",
+        "REC-019"
+      ],
+      "cited_ids": [
+        "REC-013",
+        "REC-015",
+        "REC-019",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "317000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "In March 2026, the total cost for the Direct channel across all regions and products was 317000.00, derived from four specific regional records.",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-018', 'records.csv:REC-014']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "REC-013",
+          "REC-015",
+          "REC-019",
+          "REC-020"
+        ],
+        "severity": "warning",
+        "reason": "Numeric value(s) ['317000.00'] not found verbatim in cited source(s)."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 1,
+        "source_ids": [
+          "REC-013"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 2,
+        "source_ids": [
+          "REC-015"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 3,
+        "source_ids": [
+          "REC-019"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 4,
+        "source_ids": [
+          "REC-020"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "records.csv:REC-018",
+          "records.csv:REC-014"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-018', 'records.csv:REC-014']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-012",
+    "category": "comparison",
+    "case_type": "question",
+    "expected_answer": "North revenue was 283,000.00 and South revenue was 203,000.00 in February 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90,
+    "run_id": "RUN-67425BA7E9",
+    "status": "awaiting_approval",
+    "duration_ms": 9507.18,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-006",
+        "REC-011"
+      ],
+      "cited_ids": [
+        "METRIC-001",
+        "REC-006",
+        "REC-007",
+        "REC-010",
+        "REC-011"
+      ],
+      "matched_terms": [
+        "283000.00",
+        "203000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "In February 2026 (period 2026-02), the North region achieved a total revenue of 283,000.00, whereas the South region achieved a total revenue of 203,000.00.",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-019', 'records.csv:REC-003', 'records.csv:REC-015', 'records.csv:REC-018', 'records.csv:REC-001', 'records.csv:REC-002', 'records.csv:REC-014']. Report each source's value (including records.csv) with its source ID and flag any conflict.",
+      "Potential cross-document conflict detected (computed_metrics: ['000.00', '2026', '203', '283'], records.csv: ['000.00', '104', '132', '151', '2026', '203', '283', '99']); clarify scope or conflict between sources."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 1,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 2,
+        "source_ids": [
+          "REC-006"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 3,
+        "source_ids": [
+          "REC-010"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 4,
+        "source_ids": [
+          "REC-007"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 5,
+        "source_ids": [
+          "REC-011"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "records.csv:REC-019",
+          "records.csv:REC-003",
+          "records.csv:REC-015",
+          "records.csv:REC-018",
+          "records.csv:REC-001",
+          "records.csv:REC-002",
+          "records.csv:REC-014"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-019', 'records.csv:REC-003', 'records.csv:REC-015', 'records.csv:REC-018', 'records.csv:REC-001', 'records.csv:REC-002', 'records.csv:REC-014']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "computed_metrics",
+          "records.csv"
+        ],
+        "severity": "warning",
+        "reason": "Potential cross-document conflict detected (computed_metrics: ['000.00', '2026', '203', '283'], records.csv: ['000.00', '104', '132', '151', '2026', '203', '283', '99']); clarify scope or conflict between sources."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-013",
+    "category": "policy",
+    "case_type": "question",
+    "expected_answer": "Revenue and cost amounts use two decimal places and round-half-up.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-A22F899D45",
+    "status": "awaiting_approval",
+    "duration_ms": 6992.55,
+    "attempt_count": 4,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-POLICY"
+      ],
+      "cited_ids": [
+        "BI-POLICY#C001",
+        "DOC-REFERENCE-MATERIAL#C002"
+      ],
+      "matched_terms": [
+        "two decimal",
+        "round-half-up"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "pass",
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": "The revenue rounding rules require monetary values and percentages to be rounded to two decimal places using half-up rounding or round-half-up, as specified across the reporting policy and metric calculation documentation.",
+    "actual_answerable": true,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-014",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "West Analytics Platform revenue was 159,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-A244252BBD",
+    "status": "awaiting_approval",
+    "duration_ms": 19500.05,
+    "attempt_count": 7,
+    "retries": 2,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 2,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-020"
+      ],
+      "cited_ids": [
+        "REC-020"
+      ],
+      "matched_terms": [
+        "159000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "The West Analytics Platform revenue in March 2026 was 159000.00.",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-012', 'records.csv:REC-014', 'records.csv:REC-015', 'records.csv:REC-001', 'records.csv:REC-002']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026', '5.2E+2', '9.9E+4'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "records.csv:REC-012",
+          "records.csv:REC-014",
+          "records.csv:REC-015",
+          "records.csv:REC-001",
+          "records.csv:REC-002"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-012', 'records.csv:REC-014', 'records.csv:REC-015', 'records.csv:REC-001', 'records.csv:REC-002']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-015",
+    "category": "metric",
+    "case_type": "question",
+    "expected_answer": "South Process Automation revenue was 97,000.00 in March 2026.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-83F4859206",
+    "status": "awaiting_approval",
+    "duration_ms": 8980.29,
+    "attempt_count": 5,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "REC-019"
+      ],
+      "cited_ids": [
+        "REC-019"
+      ],
+      "matched_terms": [
+        "97000.00"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "South Process Automation revenue in March 2026 was 97000.00.",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-007', 'records.csv:REC-013', 'records.csv:REC-018', 'records.csv:REC-006', 'records.csv:REC-008', 'records.csv:REC-014', 'records.csv:REC-015', 'records.csv:REC-016']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "records.csv:REC-007",
+          "records.csv:REC-013",
+          "records.csv:REC-018",
+          "records.csv:REC-006",
+          "records.csv:REC-008",
+          "records.csv:REC-014",
+          "records.csv:REC-015",
+          "records.csv:REC-016"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-007', 'records.csv:REC-013', 'records.csv:REC-018', 'records.csv:REC-006', 'records.csv:REC-008', 'records.csv:REC-014', 'records.csv:REC-015', 'records.csv:REC-016']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "TC-016",
+    "category": "unsupported_missing",
+    "case_type": "question",
+    "expected_answer": "Unanswerable: the supplied BI data ends in March 2026 and contains no December 2027 actuals or forecast.",
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-504D538156",
+    "status": "awaiting_approval",
+    "duration_ms": 4828.73,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": false,
+      "source_ok": true,
+      "cited_expected": [],
+      "cited_ids": [],
+      "matched_terms": [],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "insufficient_evidence"
+    },
+    "observed_summary": "Insufficient data: No source rows match metric filters: {'period': 'December 2027'}",
+    "actual_answerable": false,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-017",
+    "category": "unsupported_missing",
+    "case_type": "question",
+    "expected_answer": "Unanswerable: the supplied BI data contains no employee promotion plans.",
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-348751EE57",
+    "status": "awaiting_approval",
+    "duration_ms": 5049.47,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": false,
+      "source_ok": true,
+      "cited_expected": [],
+      "cited_ids": [],
+      "matched_terms": [],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "insufficient_evidence"
+    },
+    "observed_summary": "Insufficient data: Planner requested CSV metrics, but the model returned no metric tool calls",
+    "actual_answerable": false,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-018",
+    "category": "unsupported_missing",
+    "case_type": "question",
+    "expected_answer": "Unanswerable: no customer satisfaction scores or identified product are present in the supplied data.",
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60,
+    "run_id": "RUN-8F206A4C49",
+    "status": "awaiting_approval",
+    "duration_ms": 4861.18,
+    "attempt_count": 3,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": false,
+      "source_ok": true,
+      "cited_expected": [],
+      "cited_ids": [],
+      "matched_terms": [],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "insufficient_evidence"
+    },
+    "observed_summary": "Insufficient data: Planner requested CSV metrics, but the model returned no metric tool calls",
+    "actual_answerable": false,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-019",
+    "category": "bad_data",
+    "case_type": "validation",
+    "expected_answer": "Ingest the valid CSV row, reject the row with invalid revenue, report its row number, and leave exactly one record stored.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 30,
+    "run_id": null,
+    "status": "validation_passed",
+    "duration_ms": 50.06,
+    "attempt_count": 0,
+    "retries": 0,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 0,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [],
+      "cited_ids": [],
+      "matched_terms": [],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": false,
+      "review_status": "validation_passed",
+      "conflict_detected": false,
+      "missed_conflict": false
+    },
+    "observed_summary": null,
+    "actual_answerable": null,
+    "review_conflicts": [],
+    "review_flags": [],
+    "error": null
+  },
+  {
+    "id": "TC-020",
+    "category": "conflict",
+    "case_type": "conflict",
+    "expected_answer": "The structured March rows compute West revenue as 332,000.00, while the BI evaluation report states 999,999.00; these sources conflict and require review.",
+    "expect_answerable": true,
+    "manual_baseline_seconds": 180,
+    "run_id": "RUN-1AC6F5DEFB",
+    "status": "awaiting_approval",
+    "duration_ms": 20607.86,
+    "attempt_count": 7,
+    "retries": 2,
+    "invalid_output_retries": 0,
+    "rate_limit_hits": 2,
+    "score": {
+      "passed": true,
+      "outcome": "pass",
+      "answerable": true,
+      "source_ok": true,
+      "cited_expected": [
+        "BI-CONFLICT",
+        "REC-016",
+        "REC-020"
+      ],
+      "cited_ids": [
+        "BI-CONFLICT#C001",
+        "REC-016",
+        "REC-020"
+      ],
+      "matched_terms": [
+        "West",
+        "332000.00",
+        "999999.00",
+        "conflict"
+      ],
+      "missed_terms": [],
+      "term_ratio": 1.0,
+      "traceable": true,
+      "review_status": "needs_review",
+      "conflict_detected": true,
+      "missed_conflict": false
+    },
+    "observed_summary": "There is a direct conflict between the report document BI-CONFLICT and the structured source records regarding the West region revenue in March 2026. Document BI-CONFLICT states the revenue was 999999.00, whereas the structured source records (REC-016 and REC-020) total 332000.00.",
+    "actual_answerable": true,
+    "review_conflicts": [
+      "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-008', 'records.csv:REC-004', 'records.csv:REC-012']. Report each source's value (including records.csv) with its source ID and flag any conflict.",
+      "Conflict between BI-CONFLICT#C001 reporting 999999.00 and structured source rows REC-016 and REC-020 totaling 332000.00 for March 2026 West region revenue."
+    ],
+    "review_flags": [
+      {
+        "claim_index": 3,
+        "source_ids": [
+          "REC-016",
+          "REC-020"
+        ],
+        "severity": "warning",
+        "reason": "Numeric value(s) ['332000.00'] not found verbatim in cited source(s)."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "BI-CONFLICT#C001"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 1,
+        "source_ids": [
+          "REC-016"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 2,
+        "source_ids": [
+          "REC-020"
+        ],
+        "severity": "warning",
+        "reason": "Numeric BI finding must cite its computed metric_id."
+      },
+      {
+        "claim_index": 3,
+        "source_ids": [
+          "METRIC-001"
+        ],
+        "severity": "warning",
+        "reason": "Claim number(s) ['2026'] do not match the cited Python metric result."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [],
+        "severity": "warning",
+        "reason": "Summary/insight number(s) ['2026', '999999'] do not match any computed metric."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "records.csv:REC-008",
+          "records.csv:REC-004",
+          "records.csv:REC-012"
+        ],
+        "severity": "warning",
+        "reason": "Multiple sources match this question, but relevant source(s) with distinct values were omitted: ['records.csv:REC-008', 'records.csv:REC-004', 'records.csv:REC-012']. Report each source's value (including records.csv) with its source ID and flag any conflict."
+      },
+      {
+        "claim_index": 0,
+        "source_ids": [
+          "BI-CONFLICT#C001"
+        ],
+        "severity": "error",
+        "reason": "The report value 999999.00 conflicts with the actual sum computed from structured source rows (332000.00)."
+      },
+      {
+        "claim_index": 1,
+        "source_ids": [
+          "REC-016"
+        ],
+        "severity": "warning",
+        "reason": "Analyst marked a factual source-backed claim as uncertain rather than verified."
+      },
+      {
+        "claim_index": 2,
+        "source_ids": [
+          "REC-020"
+        ],
+        "severity": "warning",
+        "reason": "Analyst marked a factual source-backed claim as uncertain rather than verified."
+      }
+    ],
+    "error": null
+  }
+]

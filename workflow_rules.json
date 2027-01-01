@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "chunking": {
+    "chunk_size_chars": 600,
+    "chunk_overlap_chars": 100,
+    "min_chunk_chars": 40
+  },
+  "upload": {
+    "allowed_extensions": [".md", ".txt", ".csv"],
+    "max_file_bytes": 5242880,
+    "required_csv_columns": ["record_id", "region", "product", "channel", "period", "revenue", "units", "cost", "owner", "updated_at"]
+  },
+  "retrieval": {
+    "default_top_k": 6,
+    "max_top_k": 20,
+    "min_score": 0.01
+  },
+  "metrics": {
+    "max_tool_calls": 8,
+    "supported_metrics": [
+      "sum_revenue",
+      "sum_units",
+      "sum_cost",
+      "average_revenue",
+      "average_units",
+      "average_cost",
+      "gross_margin_percent",
+      "group_revenue",
+      "group_units",
+      "group_cost",
+      "period_change_revenue"
+    ],
+    "calculation_fields": ["revenue", "units", "cost"],
+    "dimensions": ["region", "product", "channel", "period"],
+    "decimal_places": 2,
+    "rounding": "ROUND_HALF_UP"
+  },
+  "agents": {
+    "max_subqueries": 4,
+    "max_findings": 8,
+    "require_source_ids": true,
+    "require_exact_quote_or_term_overlap": true,
+    "min_term_overlap_ratio": 0.25,
+    "auto_flag_on_empty_evidence": true,
+    "human_approval_required": true
+  },
+  "reliability": {
+    "max_retries": 3,
+    "backoff_seconds": 1.0,
+    "timeout_seconds": 30
+  }
+}
+

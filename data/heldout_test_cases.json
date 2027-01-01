@@ -1,0 +1,44 @@
+[
+  {
+    "id": "HO-001",
+    "category": "group_metric",
+    "question": "Which channel had the highest revenue in March 2026, and what were the channel totals?",
+    "expected_answer": "Direct had the highest March revenue at 496000.00, followed by Partner at 282000.00 and Digital at 257000.00.",
+    "expected_sources": ["REC-013", "REC-014", "REC-015", "REC-016", "REC-017", "REC-018", "REC-019", "REC-020"],
+    "expected_terms": ["Direct", "496000.00", "Partner", "282000.00", "Digital", "257000.00"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90
+  },
+  {
+    "id": "HO-002",
+    "category": "comparison",
+    "question": "Compare average cost per record for North and South in March 2026.",
+    "expected_answer": "North average cost was 78500.00; South average cost was 62500.00.",
+    "expected_sources": ["REC-014", "REC-018", "REC-015", "REC-019"],
+    "expected_terms": ["North", "78500.00", "South", "62500.00"],
+    "expect_answerable": true,
+    "manual_baseline_seconds": 90
+  },
+  {
+    "id": "HO-003",
+    "category": "conflict",
+    "question": "What was South Process Automation revenue in March 2026 according to the report and source rows?",
+    "expected_answer": "The source row REC-019 computes South Process Automation revenue as 97000.00, while the BI report states 120000.00; the sources conflict and require review.",
+    "expected_sources": ["BI-HOCONFLICT", "REC-019"],
+    "expected_terms": ["South", "97000.00", "120000.00", "conflict"],
+    "expect_answerable": true,
+    "expect_conflict": true,
+    "setup_document": "# BI-HOCONFLICT: South Product Revenue\n\nDocument ID: BI-HOCONFLICT\n\nSouth Process Automation revenue in March 2026 was 120000.00.\n",
+    "manual_baseline_seconds": 180
+  },
+  {
+    "id": "HO-004",
+    "category": "unsupported_missing",
+    "question": "Which customer segment had the highest retention rate in March 2026?",
+    "expected_answer": "Unanswerable: the supplied BI data contains no customer segment or retention measurements.",
+    "expected_sources": [],
+    "expected_terms": [],
+    "expect_answerable": false,
+    "manual_baseline_seconds": 60
+  }
+]
